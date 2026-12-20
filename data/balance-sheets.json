@@ -1,0 +1,6565 @@
+{
+ "updatedAt": "2026-12-17T23:32:12.023Z",
+ "quartersPulled": [
+  "CY2026Q3I",
+  "CY2026Q2I",
+  "CY2026Q1I",
+  "CY2025Q4I",
+  "CY2025Q3I",
+  "CY2025Q2I",
+  "CY2025Q1I"
+ ],
+ "framesUsed": 28,
+ "requests": 28,
+ "holders": [
+  {
+   "cik": "0001050446",
+   "name": "STRATEGY INC",
+   "tickers": [
+    "MSTR",
+    "STRC",
+    "STRF",
+    "STRK",
+    "STRD"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 70824007000,
+   "basis": "fair value",
+   "prevValue": 49672080000,
+   "prevEnd": "2026-06-30",
+   "change": 0.4258313120771266,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000060/0001050446-26-000060-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001050446&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 9,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526498519/mstr-20261215.htm",
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 58854028000
+    },
+    {
+     "end": "2026-03-31",
+     "value": 51649675000
+    },
+    {
+     "end": "2026-06-30",
+     "value": 49672080000
+    },
+    {
+     "end": "2026-09-30",
+     "value": 70824007000
+    }
+   ],
+   "rank": 1
+  },
+  {
+   "cik": "0001980994",
+   "name": "iShares Bitcoin Trust ETF",
+   "tickers": [
+    "IBIT"
+   ],
+   "type": "Fund or ETF",
+   "periodEnd": "2026-09-30",
+   "value": 67044294946,
+   "basis": "fair value",
+   "prevValue": 43395920710,
+   "prevEnd": "2026-06-30",
+   "change": 0.5449446364794043,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1980994/000143774926035539/0001437749-26-035539-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001980994&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 2,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1980994/000143774926036917/ibit20261112_8k.htm",
+   "history": [
+    {
+     "end": "2025-03-31",
+     "value": 47785797093
+    },
+    {
+     "end": "2025-06-30",
+     "value": 74720071026
+    },
+    {
+     "end": "2025-09-30",
+     "value": 87952924873
+    },
+    {
+     "end": "2025-12-31",
+     "value": 67415764355
+    },
+    {
+     "end": "2026-03-31",
+     "value": 53396223856
+    },
+    {
+     "end": "2026-06-30",
+     "value": 43395920710
+    },
+    {
+     "end": "2026-09-30",
+     "value": 67044294946
+    }
+   ],
+   "rank": 2
+  },
+  {
+   "cik": "0001783879",
+   "name": "Robinhood Markets, Inc.",
+   "tickers": [
+    "HOOD"
+   ],
+   "type": "Exchange or broker",
+   "periodEnd": "2026-09-30",
+   "value": 37900000000,
+   "basis": "fair value",
+   "prevValue": 26300000000,
+   "prevEnd": "2026-06-30",
+   "change": 0.44106463878326996,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1783879/000178387926000167/0001783879-26-000167-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001783879&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 0,
+   "radarLatestUrl": null,
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 38200000000
+    },
+    {
+     "end": "2026-03-31",
+     "value": 30500000000
+    },
+    {
+     "end": "2026-06-30",
+     "value": 26300000000
+    },
+    {
+     "end": "2026-09-30",
+     "value": 37900000000
+    }
+   ],
+   "rank": 3
+  },
+  {
+   "cik": "0001829311",
+   "name": "BITMINE IMMERSION TECHNOLOGIES, INC.",
+   "tickers": [
+    "BMNR",
+    "BMNP"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-08-31",
+   "value": 14577069000,
+   "basis": "fair value",
+   "prevValue": 10871934000,
+   "prevEnd": "2026-05-31",
+   "change": 0.340798150540649,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1829311/000162828026072846/0001628280-26-072846-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001829311&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 9,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1829311/000149315226056596/form8-k.htm",
+   "history": [
+    {
+     "end": "2025-08-31",
+     "value": 8281530000
+    },
+    {
+     "end": "2026-02-28",
+     "value": 8806282000
+    },
+    {
+     "end": "2026-05-31",
+     "value": 10871934000
+    },
+    {
+     "end": "2026-08-31",
+     "value": 14577069000
+    }
+   ],
+   "rank": 4
+  },
+  {
+   "cik": "0002000638",
+   "name": "iShares Ethereum Trust ETF",
+   "tickers": [
+    "ETHA"
+   ],
+   "type": "Fund or ETF",
+   "periodEnd": "2026-09-30",
+   "value": 9901885235,
+   "basis": "fair value",
+   "prevValue": 4293888717,
+   "prevEnd": "2026-06-30",
+   "change": 1.30604142016939,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/2000638/000143774926035533/0001437749-26-035533-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002000638&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 2,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/2000638/000143774926036911/etha20261112_8k.htm",
+   "history": [
+    {
+     "end": "2025-03-31",
+     "value": 2186653058
+    },
+    {
+     "end": "2025-06-30",
+     "value": 4396336194
+    },
+    {
+     "end": "2025-09-30",
+     "value": 15874086142
+    },
+    {
+     "end": "2025-12-31",
+     "value": 10303043495
+    },
+    {
+     "end": "2026-03-31",
+     "value": 6379790561
+    },
+    {
+     "end": "2026-06-30",
+     "value": 4293888717
+    },
+    {
+     "end": "2026-09-30",
+     "value": 9901885235
+    }
+   ],
+   "rank": 5
+  },
+  {
+   "cik": "0001859392",
+   "name": "Galaxy Digital Inc.",
+   "tickers": [
+    "GLXY"
+   ],
+   "type": "Exchange or broker",
+   "periodEnd": "2026-09-30",
+   "value": 4301392000,
+   "basis": "fair value",
+   "prevValue": 3517411000,
+   "prevEnd": "2026-06-30",
+   "change": 0.22288581004608218,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1859392/000185939226000112/0001859392-26-000112-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001859392&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 1,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1859392/000185939226000112/glxy-20260930.htm",
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 4541661000
+    },
+    {
+     "end": "2026-03-31",
+     "value": 3673619000
+    },
+    {
+     "end": "2026-06-30",
+     "value": 3517411000
+    },
+    {
+     "end": "2026-09-30",
+     "value": 4301392000
+    }
+   ],
+   "rank": 6
+  },
+  {
+   "cik": "0002070457",
+   "name": "TWENTY ONE CAPITAL, INC.",
+   "tickers": [
+    "XXI"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 3643080000,
+   "basis": "fair value",
+   "prevValue": 2550162413,
+   "prevEnd": "2026-06-30",
+   "change": 0.42856783608315224,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/2070457/000162828026073570/0001628280-26-073570-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002070457&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 3,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/2070457/000121390026119217/ea0312081-424b3_twentyone.htm",
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 3799545000
+    },
+    {
+     "end": "2026-03-31",
+     "value": 2951638847
+    },
+    {
+     "end": "2026-06-30",
+     "value": 2550162413
+    },
+    {
+     "end": "2026-09-30",
+     "value": 3643080000
+    }
+   ],
+   "rank": 7
+  },
+  {
+   "cik": "0002078856",
+   "name": "Hyperliquid Strategies Inc",
+   "tickers": [
+    "PURR"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 3505355000,
+   "basis": "fair value",
+   "prevValue": 1916076000,
+   "prevEnd": "2026-06-30",
+   "change": 0.8294446566837641,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/2078856/000119312526450174/0001193125-26-450174-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002078856&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 5,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/2078856/000119312526450063/purr-20261104.htm",
+   "history": [
+    {
+     "end": "2025-06-30",
+     "value": 0
+    },
+    {
+     "end": "2025-09-30",
+     "value": 0
+    },
+    {
+     "end": "2025-12-31",
+     "value": 327610000
+    },
+    {
+     "end": "2026-03-31",
+     "value": 689545000
+    },
+    {
+     "end": "2026-06-30",
+     "value": 1916076000
+    },
+    {
+     "end": "2026-09-30",
+     "value": 3505355000
+    }
+   ],
+   "rank": 8
+  },
+  {
+   "cik": "0001869699",
+   "name": "ARK 21Shares Bitcoin ETF",
+   "tickers": [
+    "TBIT"
+   ],
+   "type": "Fund or ETF",
+   "periodEnd": "2026-09-30",
+   "value": 2889089000,
+   "basis": "fair value",
+   "prevValue": 1889314000,
+   "prevEnd": "2026-06-30",
+   "change": 0.5291735518817942,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1869699/000121390026116875/0001213900-26-116875-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001869699&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 0,
+   "radarLatestUrl": null,
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 3305394000
+    },
+    {
+     "end": "2026-03-31",
+     "value": 2388764000
+    },
+    {
+     "end": "2026-06-30",
+     "value": 1889314000
+    },
+    {
+     "end": "2026-09-30",
+     "value": 2889089000
+    }
+   ],
+   "rank": 9
+  },
+  {
+   "cik": "0001507605",
+   "name": "MARA HOLDINGS, INC.",
+   "tickers": [
+    "MARA"
+   ],
+   "type": "Miner",
+   "periodEnd": "2026-09-30",
+   "value": 2843785000,
+   "basis": "fair value",
+   "prevValue": 2085174000,
+   "prevEnd": "2026-06-30",
+   "change": 0.363811844958742,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1507605/000150760526000028/0001507605-26-000028-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001507605&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 3,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1507605/000095014226003169/eh260859260_8k.htm",
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 4711691000
+    },
+    {
+     "end": "2026-03-31",
+     "value": 2410844000
+    },
+    {
+     "end": "2026-06-30",
+     "value": 2085174000
+    },
+    {
+     "end": "2026-09-30",
+     "value": 2843785000
+    }
+   ],
+   "rank": 10
+  },
+  {
+   "cik": "0001920406",
+   "name": "STRIVE, INC.",
+   "tickers": [
+    "ASST",
+    "SATS",
+    "SATA"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 2340192000,
+   "basis": "current + noncurrent",
+   "prevValue": 1164639000,
+   "prevEnd": "2026-06-30",
+   "change": 1.009371144191462,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1920406/000162828026071332/0001628280-26-071332-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001920406&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 10,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1920406/000162828026078732/asst-20261214.htm",
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 668486000
+    },
+    {
+     "end": "2026-03-31",
+     "value": 929396000
+    },
+    {
+     "end": "2026-06-30",
+     "value": 1164639000
+    },
+    {
+     "end": "2026-09-30",
+     "value": 2340192000
+    }
+   ],
+   "rank": 11
+  },
+  {
+   "cik": "0001679788",
+   "name": "Coinbase Global, Inc.",
+   "tickers": [
+    "COIN"
+   ],
+   "type": "Exchange or broker",
+   "periodEnd": "2026-09-30",
+   "value": 2224811000,
+   "basis": "fair value",
+   "prevValue": 1468395000,
+   "prevEnd": "2026-06-30",
+   "change": 0.5151311465920273,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000122/0001679788-26-000122-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001679788&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 0,
+   "radarLatestUrl": null,
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 1998871000
+    },
+    {
+     "end": "2026-03-31",
+     "value": 1601231000
+    },
+    {
+     "end": "2026-06-30",
+     "value": 1468395000
+    },
+    {
+     "end": "2026-09-30",
+     "value": 2224811000
+    }
+   ],
+   "rank": 12
+  },
+  {
+   "cik": "0001981535",
+   "name": "SHARPLINK, INC.",
+   "tickers": [
+    "SBET"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 1615154000,
+   "basis": "current + noncurrent",
+   "prevValue": 988838000,
+   "prevEnd": "2026-06-30",
+   "change": 0.6333858528899577,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1981535/000149315226050483/0001493152-26-050483-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001981535&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 3,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1981535/000149315226053652/form8-k.htm",
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 1901565000
+    },
+    {
+     "end": "2026-03-31",
+     "value": 1239140000
+    },
+    {
+     "end": "2026-06-30",
+     "value": 988838000
+    },
+    {
+     "end": "2026-09-30",
+     "value": 1615154000
+    }
+   ],
+   "rank": 13
+  },
+  {
+   "cik": "0001181412",
+   "name": "Space Exploration Technologies Corp.",
+   "tickers": [
+    "SPCX"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 1573000000,
+   "basis": "fair value",
+   "prevValue": 1098000000,
+   "prevEnd": "2026-06-30",
+   "change": 0.4326047358834244,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/0001628280-26-066880-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001181412&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 0,
+   "radarLatestUrl": null,
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 1637000000
+    },
+    {
+     "end": "2026-06-30",
+     "value": 1098000000
+    },
+    {
+     "end": "2026-09-30",
+     "value": 1573000000
+    }
+   ],
+   "rank": 14
+  },
+  {
+   "cik": "0001964789",
+   "name": "Hut 8 Corp.",
+   "tickers": [
+    "HUT"
+   ],
+   "type": "Miner",
+   "periodEnd": "2026-09-30",
+   "value": 1406735000,
+   "basis": "current + noncurrent",
+   "prevValue": 1036515000,
+   "prevEnd": "2026-06-30",
+   "change": 0.35717765782453703,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1964789/000119312526446146/0001193125-26-446146-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001964789&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 4,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926133026/tm2630922d1_8k.htm",
+   "history": [
+    {
+     "end": "2025-03-31",
+     "value": 847244000
+    },
+    {
+     "end": "2025-06-30",
+     "value": 1143179000
+    },
+    {
+     "end": "2025-09-30",
+     "value": 1562266000
+    },
+    {
+     "end": "2025-12-31",
+     "value": 1371903000
+    },
+    {
+     "end": "2026-03-31",
+     "value": 1114157000
+    },
+    {
+     "end": "2026-06-30",
+     "value": 1036515000
+    },
+    {
+     "end": "2026-09-30",
+     "value": 1406735000
+    }
+   ],
+   "rank": 15
+  },
+  {
+   "cik": "0001838028",
+   "name": "VanEck Bitcoin ETF",
+   "tickers": [
+    "HODL"
+   ],
+   "type": "Fund or ETF",
+   "periodEnd": "2026-09-30",
+   "value": 1232785137,
+   "basis": "fair value",
+   "prevValue": 958827545,
+   "prevEnd": "2026-06-30",
+   "change": 0.2857214453512597,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1838028/000093041326003323/0000930413-26-003323-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001838028&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 4,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1838028/000183802826000012/vaneckbitcoinetf424b3index.htm",
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 1382273990
+    },
+    {
+     "end": "2026-03-31",
+     "value": 1158283647
+    },
+    {
+     "end": "2026-06-30",
+     "value": 958827545
+    },
+    {
+     "end": "2026-09-30",
+     "value": 1232785137
+    }
+   ],
+   "rank": 16
+  },
+  {
+   "cik": "0002099103",
+   "name": "iShares Staked Ethereum Trust ETF",
+   "tickers": [
+    "ETHB"
+   ],
+   "type": "Fund or ETF",
+   "periodEnd": "2026-09-30",
+   "value": 1188766519,
+   "basis": "fair value",
+   "prevValue": 459450831,
+   "prevEnd": "2026-06-30",
+   "change": 1.5873639545120335,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/2099103/000143774926035531/0001437749-26-035531-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002099103&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 2,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/2099103/000143774926036916/ethb20261112_8k.htm",
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 0
+    },
+    {
+     "end": "2026-03-31",
+     "value": 409835035
+    },
+    {
+     "end": "2026-06-30",
+     "value": 459450831
+    },
+    {
+     "end": "2026-09-30",
+     "value": 1188766519
+    }
+   ],
+   "rank": 17
+  },
+  {
+   "cik": "0001790169",
+   "name": "ZeroStack Corp.",
+   "tickers": [
+    "ZSTK"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 1022307000,
+   "basis": "fair value",
+   "prevValue": 15218000,
+   "prevEnd": "2026-06-30",
+   "change": 66.17748718622684,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1790169/000106299326006221/0001062993-26-006221-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001790169&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 2,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1790169/000106299326006403/forms3a.htm",
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 121026000
+    },
+    {
+     "end": "2026-03-31",
+     "value": 38405000
+    },
+    {
+     "end": "2026-06-30",
+     "value": 15218000
+    },
+    {
+     "end": "2026-09-30",
+     "value": 1022307000
+    }
+   ],
+   "rank": 18
+  },
+  {
+   "cik": "0001318605",
+   "name": "Tesla, Inc.",
+   "tickers": [
+    "TSLA"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 962000000,
+   "basis": "fair value",
+   "prevValue": 674000000,
+   "prevEnd": "2026-06-30",
+   "change": 0.42729970326409494,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/0001628280-26-066775-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001318605&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 0,
+   "radarLatestUrl": null,
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 1008000000
+    },
+    {
+     "end": "2026-03-31",
+     "value": 786000000
+    },
+    {
+     "end": "2026-06-30",
+     "value": 674000000
+    },
+    {
+     "end": "2026-09-30",
+     "value": 962000000
+    }
+   ],
+   "rank": 19
+  },
+  {
+   "cik": "0001512673",
+   "name": "Block, Inc.",
+   "tickers": [
+    "XYZ",
+    "BSQKZ"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 771881000,
+   "basis": "fair value",
+   "prevValue": 533866000,
+   "prevEnd": "2026-06-30",
+   "change": 0.44583284944162016,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1512673/000162828026069524/0001628280-26-069524-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001512673&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 2,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1512673/000119312526488344/d93280d8k.htm",
+   "history": [
+    {
+     "end": "2025-03-31",
+     "value": 708450000
+    },
+    {
+     "end": "2025-06-30",
+     "value": 931656000
+    },
+    {
+     "end": "2025-09-30",
+     "value": 1001419000
+    },
+    {
+     "end": "2025-12-31",
+     "value": 777515000
+    },
+    {
+     "end": "2026-03-31",
+     "value": 617290000
+    },
+    {
+     "end": "2026-06-30",
+     "value": 533866000
+    },
+    {
+     "end": "2026-09-30",
+     "value": 771881000
+    }
+   ],
+   "rank": 20
+  },
+  {
+   "cik": "0002000046",
+   "name": "Fidelity® Ethereum Fund",
+   "tickers": [
+    "FETH"
+   ],
+   "type": "Fund or ETF",
+   "periodEnd": "2026-09-30",
+   "value": 766100000,
+   "basis": "fair value",
+   "prevValue": null,
+   "prevEnd": null,
+   "change": null,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/2000046/000119312526451442/0001193125-26-451442-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002000046&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 0,
+   "radarLatestUrl": null,
+   "history": [
+    {
+     "end": "2026-09-30",
+     "value": 766100000
+    }
+   ],
+   "rank": 21
+  },
+  {
+   "cik": "0001755953",
+   "name": "American Bitcoin Corp.",
+   "tickers": [
+    "ABTC"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 702923000,
+   "basis": "fair value",
+   "prevValue": 478891000,
+   "prevEnd": "2026-06-30",
+   "change": 0.4678141790094197,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1755953/000119312526447413/0001193125-26-447413-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001755953&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 4,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1755953/000119312526482829/abtc-20261127.htm",
+   "history": [
+    {
+     "end": "2025-06-30",
+     "value": 40285000
+    },
+    {
+     "end": "2025-09-30",
+     "value": 392370000
+    },
+    {
+     "end": "2025-12-31",
+     "value": 472577000
+    },
+    {
+     "end": "2026-03-31",
+     "value": 478989000
+    },
+    {
+     "end": "2026-06-30",
+     "value": 478891000
+    },
+    {
+     "end": "2026-09-30",
+     "value": 702923000
+    }
+   ],
+   "rank": 22
+  },
+  {
+   "cik": "0002031069",
+   "name": "Hashdex Nasdaq CME Crypto Index ETF",
+   "tickers": [
+    "NCIQ"
+   ],
+   "type": "Fund or ETF",
+   "periodEnd": "2026-09-30",
+   "value": 498220901,
+   "basis": "fair value",
+   "prevValue": 189911546,
+   "prevEnd": "2026-06-30",
+   "change": 1.6234366024275322,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/2031069/000121390026119764/0001213900-26-119764-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002031069&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 4,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/2031069/000121390026129188/ea0314973-424b3_hashdex.htm",
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 121199193
+    },
+    {
+     "end": "2026-03-31",
+     "value": 98000953
+    },
+    {
+     "end": "2026-06-30",
+     "value": 189911546
+    },
+    {
+     "end": "2026-09-30",
+     "value": 498220901
+    }
+   ],
+   "rank": 23
+  },
+  {
+   "cik": "0001784970",
+   "name": "NEXT TECHNOLOGY HOLDING INC",
+   "tickers": [
+    "NXTT"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 488026791,
+   "basis": "fair value",
+   "prevValue": 351509806,
+   "prevEnd": "2026-06-30",
+   "change": 0.388373190931692,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1784970/000121390026116604/0001213900-26-116604-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001784970&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 6,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1784970/000121390026127622/ea0314870-8k_nexttech.htm",
+   "history": [
+    {
+     "end": "2025-03-31",
+     "value": 481717253
+    },
+    {
+     "end": "2025-09-30",
+     "value": 666804429
+    },
+    {
+     "end": "2025-12-31",
+     "value": 516153485
+    },
+    {
+     "end": "2026-03-31",
+     "value": 389642362
+    },
+    {
+     "end": "2026-06-30",
+     "value": 351509806
+    },
+    {
+     "end": "2026-09-30",
+     "value": 488026791
+    }
+   ],
+   "rank": 24
+  },
+  {
+   "cik": "0001861657",
+   "name": "CANTON STRATEGIC HOLDINGS, INC.",
+   "tickers": [
+    "CNTN"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 482149407,
+   "basis": "fair value",
+   "prevValue": 523353752,
+   "prevEnd": "2026-06-30",
+   "change": -0.07873134537115156,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1861657/000149315226052069/0001493152-26-052069-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001861657&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 2,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1861657/000149315226052058/form8-k.htm",
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 501760369
+    },
+    {
+     "end": "2026-03-31",
+     "value": 541569363
+    },
+    {
+     "end": "2026-06-30",
+     "value": 523353752
+    },
+    {
+     "end": "2026-09-30",
+     "value": 482149407
+    }
+   ],
+   "rank": 25
+  },
+  {
+   "cik": "0001509745",
+   "name": "CYPHERPUNK TECHNOLOGIES INC.",
+   "tickers": [
+    "CYPH"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 470146000,
+   "basis": "fair value",
+   "prevValue": 129387000,
+   "prevEnd": "2026-06-30",
+   "change": 2.633641710527333,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1509745/000110465926127609/0001104659-26-127609-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001509745&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 4,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1509745/000110465926135755/tm2631523d1_8k.htm",
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 147404000
+    },
+    {
+     "end": "2026-03-31",
+     "value": 73849000
+    },
+    {
+     "end": "2026-06-30",
+     "value": 129387000
+    },
+    {
+     "end": "2026-09-30",
+     "value": 470146000
+    }
+   ],
+   "rank": 26
+  },
+  {
+   "cik": "0001992870",
+   "name": "Franklin Templeton Digital Holdings Trust",
+   "tickers": [
+    "EZBC"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 469006580,
+   "basis": "fair value",
+   "prevValue": 334751802,
+   "prevEnd": "2026-06-30",
+   "change": 0.40105767078141075,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1992870/000114036126043701/0001140361-26-043701-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001992870&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 1,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1992870/000114036126043701/ef20080543_10q.htm",
+   "history": [
+    {
+     "end": "2025-03-31",
+     "value": 411158674
+    },
+    {
+     "end": "2025-06-30",
+     "value": 559666521
+    },
+    {
+     "end": "2025-09-30",
+     "value": 661347104
+    },
+    {
+     "end": "2026-03-31",
+     "value": 429409784
+    },
+    {
+     "end": "2026-06-30",
+     "value": 334751802
+    },
+    {
+     "end": "2026-09-30",
+     "value": 469006580
+    }
+   ],
+   "rank": 27
+  },
+  {
+   "cik": "0001641398",
+   "name": "GD CULTURE GROUP LIMITED",
+   "tickers": [
+    "GDC"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-06-30",
+   "value": 451232439,
+   "basis": "fair value",
+   "prevValue": 500541371,
+   "prevEnd": "2026-03-31",
+   "change": -0.0985112017843576,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1641398/000121390026090150/0001213900-26-090150-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001641398&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 0,
+   "radarLatestUrl": null,
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 662996878
+    },
+    {
+     "end": "2026-03-31",
+     "value": 500541371
+    },
+    {
+     "end": "2026-06-30",
+     "value": 451232439
+    }
+   ],
+   "rank": 28
+  },
+  {
+   "cik": "0002059438",
+   "name": "FRANKLIN XRP TRUST",
+   "tickers": [
+    "XRPZ"
+   ],
+   "type": "Fund or ETF",
+   "periodEnd": "2026-09-30",
+   "value": 439668398,
+   "basis": "fair value",
+   "prevValue": 236479504,
+   "prevEnd": "2026-06-30",
+   "change": 0.8592241211737318,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/2059438/000114036126043720/0001140361-26-043720-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002059438&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 0,
+   "radarLatestUrl": null,
+   "history": [
+    {
+     "end": "2026-03-31",
+     "value": 215061670
+    },
+    {
+     "end": "2026-06-30",
+     "value": 236479504
+    },
+    {
+     "end": "2026-09-30",
+     "value": 439668398
+    }
+   ],
+   "rank": 29
+  },
+  {
+   "cik": "0002076163",
+   "name": "SILVIA, INC.",
+   "tickers": [
+    "SVIA",
+    "SVIAW"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 420680000,
+   "basis": "fair value",
+   "prevValue": 313378000,
+   "prevEnd": "2026-06-30",
+   "change": 0.3424043806521198,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/2076163/000149315226051854/0001493152-26-051854-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002076163&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 2,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/2076163/000149315226053129/form424b3.htm",
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 441791000
+    },
+    {
+     "end": "2026-03-31",
+     "value": 372277000
+    },
+    {
+     "end": "2026-06-30",
+     "value": 313378000
+    },
+    {
+     "end": "2026-09-30",
+     "value": 420680000
+    }
+   ],
+   "rank": 30
+  },
+  {
+   "cik": "0000862861",
+   "name": "AI FINANCIAL CORPORATION",
+   "tickers": [
+    "AIFC"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-26",
+   "value": 417441000,
+   "basis": "fair value",
+   "prevValue": 421283000,
+   "prevEnd": "2026-06-27",
+   "change": -0.009119760351117895,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/862861/000149315226051057/0001493152-26-051057-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000862861&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 0,
+   "radarLatestUrl": null,
+   "history": [
+    {
+     "end": "2025-12-28",
+     "value": 1054663000
+    },
+    {
+     "end": "2026-03-28",
+     "value": 706362000
+    },
+    {
+     "end": "2026-06-27",
+     "value": 421283000
+    },
+    {
+     "end": "2026-09-26",
+     "value": 417441000
+    }
+   ],
+   "rank": 31
+  },
+  {
+   "cik": "0002055592",
+   "name": "Gemini Space Station, Inc.",
+   "tickers": [
+    "GEMI"
+   ],
+   "type": "Exchange or broker",
+   "periodEnd": "2026-09-30",
+   "value": 415241000,
+   "basis": "fair value",
+   "prevValue": 331048000,
+   "prevEnd": "2026-06-30",
+   "change": 0.25432263599236365,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/2055592/000205559226000074/0002055592-26-000074-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002055592&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 2,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/2055592/000205559226000074/gemi-20260930.htm",
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 439622000
+    },
+    {
+     "end": "2026-03-31",
+     "value": 271956000
+    },
+    {
+     "end": "2026-06-30",
+     "value": 331048000
+    },
+    {
+     "end": "2026-09-30",
+     "value": 415241000
+    }
+   ],
+   "rank": 32
+  },
+  {
+   "cik": "0001849635",
+   "name": "Trump Media & Technology Group Corp.",
+   "tickers": [
+    "DJT",
+    "DJTWW"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 406671200,
+   "basis": "fair value",
+   "prevValue": 597675600,
+   "prevEnd": "2026-06-30",
+   "change": -0.3195787146070544,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926035884/0001437749-26-035884-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001849635&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 5,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926038691/djt20261201_8k.htm",
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 904370600
+    },
+    {
+     "end": "2026-03-31",
+     "value": 700075300
+    },
+    {
+     "end": "2026-06-30",
+     "value": 597675600
+    },
+    {
+     "end": "2026-09-30",
+     "value": 406671200
+    }
+   ],
+   "rank": 33
+  },
+  {
+   "cik": "0001710350",
+   "name": "BIT DIGITAL, INC.",
+   "tickers": [
+    "BTBT"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 401068000,
+   "basis": "current + noncurrent",
+   "prevValue": 240298000,
+   "prevEnd": "2026-06-30",
+   "change": 0.6690442700313777,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1710350/000121390026118350/0001213900-26-118350-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001710350&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 4,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1710350/000121390026128444/ea0315032-8k_bitdigital.htm",
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 415734000
+    },
+    {
+     "end": "2026-03-31",
+     "value": 2296509
+    },
+    {
+     "end": "2026-06-30",
+     "value": 240298000
+    },
+    {
+     "end": "2026-09-30",
+     "value": 401068000
+    }
+   ],
+   "rank": 34
+  },
+  {
+   "cik": "0002039505",
+   "name": "Canary XRP ETF",
+   "tickers": [
+    "XRPC"
+   ],
+   "type": "Fund or ETF",
+   "periodEnd": "2026-09-30",
+   "value": 368802432,
+   "basis": "fair value",
+   "prevValue": 241278596,
+   "prevEnd": "2026-06-30",
+   "change": 0.5285335629191078,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/2039505/000199937126025352/0001999371-26-025352-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002039505&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 0,
+   "radarLatestUrl": null,
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 322967103
+    },
+    {
+     "end": "2026-03-31",
+     "value": 264883295
+    },
+    {
+     "end": "2026-06-30",
+     "value": 241278596
+    },
+    {
+     "end": "2026-09-30",
+     "value": 368802432
+    }
+   ],
+   "rank": 35
+  },
+  {
+   "cik": "0001482541",
+   "name": "BNB STANDARD CORPORATION",
+   "tickers": [
+    "BNC",
+    "BNCWZ",
+    "BNCWW"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-10-31",
+   "value": 364984000,
+   "basis": "fair value",
+   "prevValue": 304507000,
+   "prevEnd": "2026-07-31",
+   "change": 0.1986062717770035,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1482541/000148254126000094/0001482541-26-000094-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001482541&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 5,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1482541/000148254126000094/bncww-20261031.htm",
+   "history": [
+    {
+     "end": "2025-08-05",
+     "value": 66300000
+    },
+    {
+     "end": "2025-10-31",
+     "value": 567987094
+    },
+    {
+     "end": "2026-01-31",
+     "value": 409179888
+    },
+    {
+     "end": "2026-04-30",
+     "value": 319622000
+    },
+    {
+     "end": "2026-07-31",
+     "value": 304507000
+    },
+    {
+     "end": "2026-10-31",
+     "value": 364984000
+    }
+   ],
+   "rank": 36
+  },
+  {
+   "cik": "0001775194",
+   "name": "UPEXI, INC.",
+   "tickers": [
+    "UPXI"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 360554834,
+   "basis": "fair value",
+   "prevValue": 360254544,
+   "prevEnd": "2026-06-30",
+   "change": 0.0008335495138126558,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1775194/000147793226006820/0001477932-26-006820-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001775194&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 2,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1775194/000147793226006882/upxi_8k.htm",
+   "history": [
+    {
+     "end": "2025-06-30",
+     "value": 105891706
+    },
+    {
+     "end": "2025-09-30",
+     "value": 322724233
+    },
+    {
+     "end": "2026-03-31",
+     "value": 184902888
+    },
+    {
+     "end": "2026-06-30",
+     "value": 360254544
+    },
+    {
+     "end": "2026-09-30",
+     "value": 360554834
+    }
+   ],
+   "rank": 37
+  },
+  {
+   "cik": "0001946573",
+   "name": "NAKAMOTO INC.",
+   "tickers": [
+    "NAKA",
+    "NAKAW"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 357916000,
+   "basis": "fair value",
+   "prevValue": 261714000,
+   "prevEnd": "2026-06-30",
+   "change": 0.36758446242845244,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1946573/000162828026073455/0001628280-26-073455-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001946573&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 5,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1946573/000149315226055340/form8-k.htm",
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 467550000
+    },
+    {
+     "end": "2026-03-31",
+     "value": 345587000
+    },
+    {
+     "end": "2026-06-30",
+     "value": 261714000
+    },
+    {
+     "end": "2026-09-30",
+     "value": 357916000
+    }
+   ],
+   "rank": 38
+  },
+  {
+   "cik": "0001566610",
+   "name": "TON STRATEGY COMPANY",
+   "tickers": [
+    "TONX"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 348458000,
+   "basis": "fair value",
+   "prevValue": 369525000,
+   "prevEnd": "2026-06-30",
+   "change": -0.05701102767065828,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1566610/000149315226051556/0001493152-26-051556-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001566610&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 1,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1566610/000149315226051556/form10-q.htm",
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 356809000
+    },
+    {
+     "end": "2026-03-31",
+     "value": 272026000
+    },
+    {
+     "end": "2026-06-30",
+     "value": 369525000
+    },
+    {
+     "end": "2026-09-30",
+     "value": 348458000
+    }
+   ],
+   "rank": 39
+  },
+  {
+   "cik": "0002092592",
+   "name": "Evernorth Holdings Inc.",
+   "tickers": [
+    "XRPN",
+    "XRPNW"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 341887231,
+   "basis": "current + noncurrent",
+   "prevValue": 348778304,
+   "prevEnd": "2026-06-30",
+   "change": -0.01975774559646921,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/2092592/000162828026073871/0001628280-26-073871-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002092592&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 4,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/2092592/000095010326019242/dp258598_8k.htm",
+   "history": [
+    {
+     "end": "2025-09-30",
+     "value": 0
+    },
+    {
+     "end": "2025-12-31",
+     "value": 612924401
+    },
+    {
+     "end": "2026-06-30",
+     "value": 348778304
+    },
+    {
+     "end": "2026-09-30",
+     "value": 341887231
+    }
+   ],
+   "rank": 40
+  },
+  {
+   "cik": "0000038264",
+   "name": "FORWARD INDUSTRIES, INC.",
+   "tickers": [
+    "FWDI"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-06-30",
+   "value": 337066000,
+   "basis": "fair value",
+   "prevValue": 507292000,
+   "prevEnd": "2026-03-31",
+   "change": -0.3355582189350512,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/38264/000168316826006270/0001683168-26-006270-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000038264&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 3,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/38264/000168316826009621/forward_8k.htm",
+   "history": [
+    {
+     "end": "2026-03-31",
+     "value": 507292000
+    },
+    {
+     "end": "2026-06-30",
+     "value": 337066000
+    }
+   ],
+   "rank": 41
+  },
+  {
+   "cik": "0001956744",
+   "name": "TRON INC.",
+   "tickers": [
+    "TRON"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 257781675,
+   "basis": "fair value",
+   "prevValue": 233784910,
+   "prevEnd": "2026-06-30",
+   "change": 0.10264462749114132,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1956744/000149315226050474/0001493152-26-050474-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001956744&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 2,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1956744/000149315226050984/form8-k.htm",
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 198078155
+    },
+    {
+     "end": "2026-03-31",
+     "value": 225123368
+    },
+    {
+     "end": "2026-06-30",
+     "value": 233784910
+    },
+    {
+     "end": "2026-09-30",
+     "value": 257781675
+    }
+   ],
+   "rank": 42
+  },
+  {
+   "cik": "0002007691",
+   "name": "Ionic Digital Inc.",
+   "tickers": [
+    "IOND"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 246893000,
+   "basis": "current + noncurrent",
+   "prevValue": 168680000,
+   "prevEnd": "2026-06-30",
+   "change": 0.46367678444391747,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/2007691/000200769126000024/0002007691-26-000024-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002007691&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 4,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/2007691/000200769126000030/ioni-20261207.htm",
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 237947000
+    },
+    {
+     "end": "2026-06-30",
+     "value": 168680000
+    },
+    {
+     "end": "2026-09-30",
+     "value": 246893000
+    }
+   ],
+   "rank": 43
+  },
+  {
+   "cik": "0001737995",
+   "name": "SkyAI, Inc.",
+   "tickers": [
+    "SKYA",
+    "SKYAW"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 231434988,
+   "basis": "fair value",
+   "prevValue": 144282193,
+   "prevEnd": "2026-06-30",
+   "change": 0.6040440139414848,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1737995/000149315226050470/0001493152-26-050470-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001737995&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 1,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1737995/000149315226050470/form10-q.htm",
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 250111125
+    },
+    {
+     "end": "2026-03-31",
+     "value": 162490274
+    },
+    {
+     "end": "2026-06-30",
+     "value": 144282193
+    },
+    {
+     "end": "2026-09-30",
+     "value": 231434988
+    }
+   ],
+   "rank": 44
+  },
+  {
+   "cik": "0001592386",
+   "name": "Virtu Financial, Inc.",
+   "tickers": [
+    "VIRT"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 222178000,
+   "basis": "fair value",
+   "prevValue": 156227000,
+   "prevEnd": "2026-06-30",
+   "change": 0.42214854026512705,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1592386/000159238626000034/0001592386-26-000034-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001592386&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 0,
+   "radarLatestUrl": null,
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 154610000
+    },
+    {
+     "end": "2026-03-31",
+     "value": 195072000
+    },
+    {
+     "end": "2026-06-30",
+     "value": 156227000
+    },
+    {
+     "end": "2026-09-30",
+     "value": 222178000
+    }
+   ],
+   "rank": 45
+  },
+  {
+   "cik": "0001758730",
+   "name": "Tradeweb Markets Inc.",
+   "tickers": [
+    "TW"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 207515000,
+   "basis": "fair value",
+   "prevValue": 230046000,
+   "prevEnd": "2026-06-30",
+   "change": -0.0979412813089556,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1758730/000175873026000144/0001758730-26-000144-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001758730&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 0,
+   "radarLatestUrl": null,
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 242729000
+    },
+    {
+     "end": "2026-03-31",
+     "value": 243498000
+    },
+    {
+     "end": "2026-06-30",
+     "value": 230046000
+    },
+    {
+     "end": "2026-09-30",
+     "value": 207515000
+    }
+   ],
+   "rank": 46
+  },
+  {
+   "cik": "0001892492",
+   "name": "EIGHTCO HOLDINGS INC.",
+   "tickers": [
+    "ORBS"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 205358377,
+   "basis": "fair value",
+   "prevValue": 228011086,
+   "prevEnd": "2026-06-30",
+   "change": -0.09934915620725564,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1892492/000149315226051864/0001493152-26-051864-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001892492&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 1,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1892492/000149315226051864/form10-q.htm",
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 165919271
+    },
+    {
+     "end": "2026-03-31",
+     "value": 175309890
+    },
+    {
+     "end": "2026-06-30",
+     "value": 228011086
+    },
+    {
+     "end": "2026-09-30",
+     "value": 205358377
+    }
+   ],
+   "rank": 47
+  },
+  {
+   "cik": "0001167419",
+   "name": "RIOT PLATFORMS, INC.",
+   "tickers": [
+    "RIOT"
+   ],
+   "type": "Miner",
+   "periodEnd": "2026-09-30",
+   "value": 201995000,
+   "basis": "fair value",
+   "prevValue": 666038000,
+   "prevEnd": "2026-06-30",
+   "change": -0.6967215083824047,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1167419/000110465926122417/0001104659-26-122417-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001167419&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 2,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1167419/000110465926122368/riot-20261029x8k.htm",
+   "history": [
+    {
+     "end": "2025-03-31",
+     "value": 1586545000
+    },
+    {
+     "end": "2025-06-30",
+     "value": 2065580000
+    },
+    {
+     "end": "2025-09-30",
+     "value": 2200053000
+    },
+    {
+     "end": "2025-12-31",
+     "value": 1575441000
+    },
+    {
+     "end": "2026-03-31",
+     "value": 1069695000
+    },
+    {
+     "end": "2026-06-30",
+     "value": 666038000
+    },
+    {
+     "end": "2026-09-30",
+     "value": 201995000
+    }
+   ],
+   "rank": 48
+  },
+  {
+   "cik": "0001383312",
+   "name": "BROADRIDGE FINANCIAL SOLUTIONS, INC.",
+   "tickers": [
+    "BR"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 185000000,
+   "basis": "current + noncurrent",
+   "prevValue": 216100000,
+   "prevEnd": "2026-06-30",
+   "change": -0.14391485423415085,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1383312/000162828026069260/0001628280-26-069260-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001383312&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 3,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1383312/000114036126047409/ef20087354_8k.htm",
+   "history": [
+    {
+     "end": "2025-06-30",
+     "value": 0
+    },
+    {
+     "end": "2026-03-31",
+     "value": 217800000
+    },
+    {
+     "end": "2026-06-30",
+     "value": 216100000
+    },
+    {
+     "end": "2026-09-30",
+     "value": 185000000
+    }
+   ],
+   "rank": 49
+  },
+  {
+   "cik": "0001389545",
+   "name": "Stablecoin Development Corporation",
+   "tickers": [
+    "SDEV"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 180209000,
+   "basis": "fair value",
+   "prevValue": 119242000,
+   "prevEnd": "2026-06-30",
+   "change": 0.5112879690042099,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1389545/000143774926033940/0001437749-26-033940-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001389545&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 1,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1389545/000143774926038070/sdev20261118_s3.htm",
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 0
+    },
+    {
+     "end": "2026-03-31",
+     "value": 160086
+    },
+    {
+     "end": "2026-06-30",
+     "value": 119242000
+    },
+    {
+     "end": "2026-09-30",
+     "value": 180209000
+    }
+   ],
+   "rank": 50
+  },
+  {
+   "cik": "0001610853",
+   "name": "SOLANA COMPANY",
+   "tickers": [
+    "HSDT"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-06-30",
+   "value": 170619000,
+   "basis": "fair value",
+   "prevValue": 172151000,
+   "prevEnd": "2026-03-31",
+   "change": -0.008899164105930259,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1610853/000161085326000007/0001610853-26-000007-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001610853&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 2,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1610853/000161085326000016/hsdt-20261111.htm",
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 256943000
+    },
+    {
+     "end": "2026-03-31",
+     "value": 172151000
+    },
+    {
+     "end": "2026-06-30",
+     "value": 170619000
+    }
+   ],
+   "rank": 51
+  },
+  {
+   "cik": "0002092446",
+   "name": "Avalanche Treasury Corporation",
+   "tickers": [
+    "AVAT"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 145488349,
+   "basis": "fair value",
+   "prevValue": null,
+   "prevEnd": null,
+   "change": null,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/2092446/000110465926126194/0001104659-26-126194-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002092446&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 2,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/2092446/000110465926130127/tm2630198d1_8k.htm",
+   "history": [
+    {
+     "end": "2026-09-30",
+     "value": 145488349
+    }
+   ],
+   "rank": 52
+  },
+  {
+   "cik": "0001894525",
+   "name": "APIMEDS PHARMACEUTICALS US, INC.",
+   "tickers": [
+    "APUS"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 142423473,
+   "basis": "fair value",
+   "prevValue": 116737168,
+   "prevEnd": "2026-06-30",
+   "change": 0.2200353618309466,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1894525/000121390026120578/0001213900-26-120578-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001894525&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 4,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1894525/000121390026126524/ea0314468-8k_apimeds.htm",
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 149885371
+    },
+    {
+     "end": "2026-03-31",
+     "value": 127815173
+    },
+    {
+     "end": "2026-06-30",
+     "value": 116737168
+    },
+    {
+     "end": "2026-09-30",
+     "value": 142423473
+    }
+   ],
+   "rank": 53
+  },
+  {
+   "cik": "0001826397",
+   "name": "AVAX ONE TECHNOLOGY LTD.",
+   "tickers": [
+    "AVX"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 138784000,
+   "basis": "fair value",
+   "prevValue": 81609000,
+   "prevEnd": "2026-06-30",
+   "change": 0.7005967479077062,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1826397/000149315226051431/0001493152-26-051431-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001826397&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 2,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1826397/000149315226051431/form10-q.htm",
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 153670000
+    },
+    {
+     "end": "2026-03-31",
+     "value": 108464000
+    },
+    {
+     "end": "2026-06-30",
+     "value": 81609000
+    },
+    {
+     "end": "2026-09-30",
+     "value": 138784000
+    }
+   ],
+   "rank": 54
+  },
+  {
+   "cik": "0002088139",
+   "name": "Bitwise Hyperliquid ETF",
+   "tickers": [
+    "BHYP"
+   ],
+   "type": "Fund or ETF",
+   "periodEnd": "2026-09-30",
+   "value": 135356000,
+   "basis": "fair value",
+   "prevValue": 89810000,
+   "prevEnd": "2026-06-30",
+   "change": 0.5071372898340942,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/2088139/000119312526460040/0001193125-26-460040-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002088139&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 0,
+   "radarLatestUrl": null,
+   "history": [
+    {
+     "end": "2026-06-30",
+     "value": 89810000
+    },
+    {
+     "end": "2026-09-30",
+     "value": 135356000
+    }
+   ],
+   "rank": 55
+  },
+  {
+   "cik": "0001876042",
+   "name": "CIRCLE INTERNET GROUP, INC.",
+   "tickers": [
+    "CRCL"
+   ],
+   "type": "Exchange or broker",
+   "periodEnd": "2026-09-30",
+   "value": 133355000,
+   "basis": "fair value",
+   "prevValue": 106539000,
+   "prevEnd": "2026-06-30",
+   "change": 0.25170125493950574,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1876042/000187604226000311/0001876042-26-000311-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001876042&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 1,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1876042/000187604226000311/crcl-20260930.htm",
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 86515000
+    },
+    {
+     "end": "2026-03-31",
+     "value": 84217000
+    },
+    {
+     "end": "2026-06-30",
+     "value": 106539000
+    },
+    {
+     "end": "2026-09-30",
+     "value": 133355000
+    }
+   ],
+   "rank": 56
+  },
+  {
+   "cik": "0001860788",
+   "name": "VanEck Ethereum ETF",
+   "tickers": [
+    "ETHV"
+   ],
+   "type": "Fund or ETF",
+   "periodEnd": "2026-09-30",
+   "value": 132867279,
+   "basis": "fair value",
+   "prevValue": 77842105,
+   "prevEnd": "2026-06-30",
+   "change": 0.7068818860949354,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1860788/000093041326003324/0000930413-26-003324-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001860788&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 4,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1860788/000186078826000009/vaneckethereumetf424b3inde.htm",
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 157608454
+    },
+    {
+     "end": "2026-03-31",
+     "value": 106794805
+    },
+    {
+     "end": "2026-06-30",
+     "value": 77842105
+    },
+    {
+     "end": "2026-09-30",
+     "value": 132867279
+    }
+   ],
+   "rank": 57
+  },
+  {
+   "cik": "0001788230",
+   "name": "IP STRATEGY HOLDINGS, INC.",
+   "tickers": [
+    "IPST"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-06-30",
+   "value": 131984808,
+   "basis": "cost",
+   "prevValue": 205358068,
+   "prevEnd": "2026-03-31",
+   "change": -0.3572942651564096,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1788230/000178823026000085/0001788230-26-000085-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001788230&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 0,
+   "radarLatestUrl": null,
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 91701203
+    },
+    {
+     "end": "2026-03-31",
+     "value": 205358068
+    },
+    {
+     "end": "2026-06-30",
+     "value": 131984808
+    }
+   ],
+   "rank": 58
+  },
+  {
+   "cik": "0001682639",
+   "name": "HYPERION DEFI, INC.",
+   "tickers": [
+    "HYPD"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 129966693,
+   "basis": "fair value",
+   "prevValue": 99840797,
+   "prevEnd": "2026-06-30",
+   "change": 0.301739338078401,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1682639/000110465926126428/0001104659-26-126428-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001682639&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 3,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1682639/000110465926130118/tm2630248d1_8k.htm",
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 43872033
+    },
+    {
+     "end": "2026-03-31",
+     "value": 60739409
+    },
+    {
+     "end": "2026-06-30",
+     "value": 99840797
+    },
+    {
+     "end": "2026-09-30",
+     "value": 129966693
+    }
+   ],
+   "rank": 59
+  },
+  {
+   "cik": "0001805526",
+   "name": "DEFI DEVELOPMENT CORP.",
+   "tickers": [
+    "DFDV",
+    "CHAD",
+    "DFDVW",
+    "DFUKF"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 117727000,
+   "basis": "fair value",
+   "prevValue": 65158000,
+   "prevEnd": "2026-06-30",
+   "change": 0.8067927192363179,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1805526/000180552626000168/0001805526-26-000168-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001805526&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 10,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1805526/000180552626000208/dfdv-20261214.htm",
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 136000000
+    },
+    {
+     "end": "2026-03-31",
+     "value": 65873000
+    },
+    {
+     "end": "2026-06-30",
+     "value": 65158000
+    },
+    {
+     "end": "2026-09-30",
+     "value": 117727000
+    }
+   ],
+   "rank": 60
+  },
+  {
+   "cik": "0002039458",
+   "name": "Canary HBAR ETF",
+   "tickers": [
+    "HBR"
+   ],
+   "type": "Fund or ETF",
+   "periodEnd": "2026-09-30",
+   "value": 87558327,
+   "basis": "fair value",
+   "prevValue": 46157486,
+   "prevEnd": "2026-06-30",
+   "change": 0.8969474853981432,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/2039458/000199937126025345/0001999371-26-025345-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002039458&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 0,
+   "radarLatestUrl": null,
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 50616211
+    },
+    {
+     "end": "2026-03-31",
+     "value": 50382418
+    },
+    {
+     "end": "2026-06-30",
+     "value": 46157486
+    },
+    {
+     "end": "2026-09-30",
+     "value": 87558327
+    }
+   ],
+   "rank": 61
+  },
+  {
+   "cik": "0001074828",
+   "name": "USBC, INC.",
+   "tickers": [
+    "USBC"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 82744436,
+   "basis": "fair value",
+   "prevValue": 58108457,
+   "prevEnd": "2026-06-30",
+   "change": 0.4239654651301445,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1074828/000107482826000107/0001074828-26-000107-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001074828&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 3,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1074828/000107482826000110/usbc-20261118.htm",
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 86637784
+    },
+    {
+     "end": "2026-03-31",
+     "value": 67169727
+    },
+    {
+     "end": "2026-06-30",
+     "value": 58108457
+    },
+    {
+     "end": "2026-09-30",
+     "value": 82744436
+    }
+   ],
+   "rank": 62
+  },
+  {
+   "cik": "0001829794",
+   "name": "Empery Digital Inc.",
+   "tickers": [
+    "EMPD"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 78200362,
+   "basis": "fair value",
+   "prevValue": 170644038,
+   "prevEnd": "2026-06-30",
+   "change": -0.541733992487918,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1829794/000168316826008381/0001683168-26-008381-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001829794&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 7,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1829794/000168316826009330/empery_8k.htm",
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 356975383
+    },
+    {
+     "end": "2026-03-31",
+     "value": 203900000
+    },
+    {
+     "end": "2026-06-30",
+     "value": 170644038
+    },
+    {
+     "end": "2026-09-30",
+     "value": 78200362
+    }
+   ],
+   "rank": 63
+  },
+  {
+   "cik": "0002063380",
+   "name": "Fidelity® Solana Fund",
+   "tickers": [
+    "FSOL"
+   ],
+   "type": "Fund or ETF",
+   "periodEnd": "2026-03-31",
+   "value": 70700000,
+   "basis": "fair value",
+   "prevValue": null,
+   "prevEnd": null,
+   "change": null,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/2063380/000119312526221069/0001193125-26-221069-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002063380&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 1,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/2063380/000119312526460394/fsol-20260930.htm",
+   "history": [
+    {
+     "end": "2026-03-31",
+     "value": 70700000
+    }
+   ],
+   "rank": 64
+  },
+  {
+   "cik": "0001527613",
+   "name": "CIMG Inc.",
+   "tickers": [
+    "CIMG"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-06-30",
+   "value": 67194891,
+   "basis": "fair value",
+   "prevValue": 49847670,
+   "prevEnd": "2026-03-31",
+   "change": 0.3480046509696441,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1527613/000149315226037866/0001493152-26-037866-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001527613&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 0,
+   "radarLatestUrl": null,
+   "history": [
+    {
+     "end": "2025-09-30",
+     "value": 57024465
+    },
+    {
+     "end": "2025-12-31",
+     "value": 63978821
+    },
+    {
+     "end": "2026-03-31",
+     "value": 49847670
+    },
+    {
+     "end": "2026-06-30",
+     "value": 67194891
+    }
+   ],
+   "rank": 65
+  },
+  {
+   "cik": "0002089969",
+   "name": "iShares Bitcoin Premium Income ETF",
+   "tickers": [
+    "BITA"
+   ],
+   "type": "Fund or ETF",
+   "periodEnd": "2026-09-30",
+   "value": 65072826,
+   "basis": "fair value",
+   "prevValue": 28595505,
+   "prevEnd": "2026-06-30",
+   "change": 1.2756312924006763,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/2089969/000143774926035540/0001437749-26-035540-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002089969&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 2,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/2089969/000143774926036913/bita20261112_8k.htm",
+   "history": [
+    {
+     "end": "2026-06-30",
+     "value": 28595505
+    },
+    {
+     "end": "2026-09-30",
+     "value": 65072826
+    }
+   ],
+   "rank": 66
+  },
+  {
+   "cik": "0001662684",
+   "name": "KULR Technology Group, Inc.",
+   "tickers": [
+    "KULR"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-06-30",
+   "value": 63922870,
+   "basis": "fair value",
+   "prevValue": 73900182,
+   "prevEnd": "2026-03-31",
+   "change": -0.13501065531881912,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1662684/000110465926095924/0001104659-26-095924-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001662684&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 2,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1662684/000110465926124826/tm2629340d2_8k.htm",
+   "history": [
+    {
+     "end": "2025-03-31",
+     "value": 55281690
+    },
+    {
+     "end": "2025-12-31",
+     "value": 93995256
+    },
+    {
+     "end": "2026-03-31",
+     "value": 73900182
+    },
+    {
+     "end": "2026-06-30",
+     "value": 63922870
+    }
+   ],
+   "rank": 67
+  },
+  {
+   "cik": "0002064124",
+   "name": "FIGURE TECHNOLOGY SOLUTIONS, INC.",
+   "tickers": [
+    "FIGR",
+    "FGRS"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 62211000,
+   "basis": "fair value",
+   "prevValue": 30539000,
+   "prevEnd": "2026-06-30",
+   "change": 1.0371001015095451,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/2064124/000162828026074112/0001628280-26-074112-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002064124&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 1,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/2064124/000162828026074112/figr-20260930.htm",
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 35942000
+    },
+    {
+     "end": "2026-03-31",
+     "value": 33253000
+    },
+    {
+     "end": "2026-06-30",
+     "value": 30539000
+    },
+    {
+     "end": "2026-09-30",
+     "value": 62211000
+    }
+   ],
+   "rank": 68
+  },
+  {
+   "cik": "0002011535",
+   "name": "FRANKLIN ETHEREUM TRUST",
+   "tickers": [
+    "EZET"
+   ],
+   "type": "Fund or ETF",
+   "periodEnd": "2026-09-30",
+   "value": 60206115,
+   "basis": "fair value",
+   "prevValue": 32599873,
+   "prevEnd": "2026-06-30",
+   "change": 0.8468205382272501,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/2011535/000114036126043712/0001140361-26-043712-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002011535&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 0,
+   "radarLatestUrl": null,
+   "history": [
+    {
+     "end": "2025-03-31",
+     "value": 21614322
+    },
+    {
+     "end": "2025-06-30",
+     "value": 35136863
+    },
+    {
+     "end": "2025-09-30",
+     "value": 90961875
+    },
+    {
+     "end": "2026-03-31",
+     "value": 42237443
+    },
+    {
+     "end": "2026-06-30",
+     "value": 32599873
+    },
+    {
+     "end": "2026-09-30",
+     "value": 60206115
+    }
+   ],
+   "rank": 69
+  },
+  {
+   "cik": "0001086600",
+   "name": "ALLIANCE RESOURCE PARTNERS LP",
+   "tickers": [
+    "ARLP"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 56257000,
+   "basis": "fair value",
+   "prevValue": 37858000,
+   "prevEnd": "2026-06-30",
+   "change": 0.4860003169739553,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1086600/000110465926123864/0001104659-26-123864-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001086600&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 0,
+   "radarLatestUrl": null,
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 51834000
+    },
+    {
+     "end": "2026-03-31",
+     "value": 42210000
+    },
+    {
+     "end": "2026-06-30",
+     "value": 37858000
+    },
+    {
+     "end": "2026-09-30",
+     "value": 56257000
+    }
+   ],
+   "rank": 70
+  },
+  {
+   "cik": "0001820190",
+   "name": "Scilex Holding Company",
+   "tickers": [
+    "SCLX",
+    "SCLXW"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-06-30",
+   "value": 56138000,
+   "basis": "fair value",
+   "prevValue": 65345000,
+   "prevEnd": "2026-03-31",
+   "change": -0.14089830897543806,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1820190/000119312526352464/0001193125-26-352464-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001820190&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 0,
+   "radarLatestUrl": null,
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 64711000
+    },
+    {
+     "end": "2026-03-31",
+     "value": 65345000
+    },
+    {
+     "end": "2026-06-30",
+     "value": 56138000
+    }
+   ],
+   "rank": 71
+  },
+  {
+   "cik": "0002067111",
+   "name": "Bitwise NEAR ETF",
+   "tickers": [
+    "NRR"
+   ],
+   "type": "Fund or ETF",
+   "periodEnd": "2026-09-30",
+   "value": 52009780,
+   "basis": "fair value",
+   "prevValue": null,
+   "prevEnd": null,
+   "change": null,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/2067111/000119312526460024/0001193125-26-460024-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002067111&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 0,
+   "radarLatestUrl": null,
+   "history": [
+    {
+     "end": "2026-09-30",
+     "value": 52009780
+    }
+   ],
+   "rank": 72
+  },
+  {
+   "cik": "0002064768",
+   "name": "Canary Staked TRX ETF",
+   "tickers": [
+    "TRXS"
+   ],
+   "type": "Fund or ETF",
+   "periodEnd": "2026-09-30",
+   "value": 50702113,
+   "basis": "fair value",
+   "prevValue": null,
+   "prevEnd": null,
+   "change": null,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/2064768/000199937126025341/0001999371-26-025341-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002064768&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 0,
+   "radarLatestUrl": null,
+   "history": [
+    {
+     "end": "2026-09-30",
+     "value": 50702113
+    }
+   ],
+   "rank": 73
+  },
+  {
+   "cik": "0001938109",
+   "name": "PINEAPPLE FINANCIAL INC.",
+   "tickers": [
+    "PTIV"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-05-31",
+   "value": 49400549,
+   "basis": "fair value",
+   "prevValue": 22427134,
+   "prevEnd": "2026-02-28",
+   "change": 1.2027134184867312,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1938109/000149315226033926/0001493152-26-033926-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001938109&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 2,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1938109/000149315226057227/form8-k.htm",
+   "history": [
+    {
+     "end": "2025-11-30",
+     "value": 11896002
+    },
+    {
+     "end": "2026-02-28",
+     "value": 22427134
+    },
+    {
+     "end": "2026-05-31",
+     "value": 49400549
+    }
+   ],
+   "rank": 74
+  },
+  {
+   "cik": "0001682149",
+   "name": "Datavault AI Inc.",
+   "tickers": [
+    "DVLT"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-06-30",
+   "value": 49016000,
+   "basis": "fair value",
+   "prevValue": 57111000,
+   "prevEnd": "2026-03-31",
+   "change": -0.14174152089790057,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1682149/000162828026058013/0001628280-26-058013-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001682149&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 0,
+   "radarLatestUrl": null,
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 92222000
+    },
+    {
+     "end": "2026-03-31",
+     "value": 57111000
+    },
+    {
+     "end": "2026-06-30",
+     "value": 49016000
+    }
+   ],
+   "rank": 75
+  },
+  {
+   "cik": "0001262104",
+   "name": "Lite Strategy, Inc.",
+   "tickers": [
+    "LITS"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 46180000,
+   "basis": "fair value",
+   "prevValue": 27272000,
+   "prevEnd": "2026-06-30",
+   "change": 0.6933118216485773,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1262104/000119312526449764/0001193125-26-449764-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001262104&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 1,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1262104/000119312526449764/lits-20260930.htm",
+   "history": [
+    {
+     "end": "2025-06-30",
+     "value": 0
+    },
+    {
+     "end": "2025-09-30",
+     "value": 99369000
+    },
+    {
+     "end": "2025-12-31",
+     "value": 63970000
+    },
+    {
+     "end": "2026-03-31",
+     "value": 40321000
+    },
+    {
+     "end": "2026-06-30",
+     "value": 27272000
+    },
+    {
+     "end": "2026-09-30",
+     "value": 46180000
+    }
+   ],
+   "rank": 76
+  },
+  {
+   "cik": "0001743745",
+   "name": "Greenlane Holdings, Inc.",
+   "tickers": [
+    "GNLN"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-16",
+   "value": 43621000,
+   "basis": "current + noncurrent",
+   "prevValue": 16442000,
+   "prevEnd": "2026-06-30",
+   "change": 1.6530227466244982,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1743745/000149315226052491/0001493152-26-052491-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001743745&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 4,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1743745/000149315226056312/form8-k.htm",
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 36555000
+    },
+    {
+     "end": "2026-03-31",
+     "value": 34232000
+    },
+    {
+     "end": "2026-06-30",
+     "value": 16442000
+    },
+    {
+     "end": "2026-09-16",
+     "value": 43621000
+    }
+   ],
+   "rank": 77
+  },
+  {
+   "cik": "0001591890",
+   "name": "FG Nexus Inc.",
+   "tickers": [
+    "FGC",
+    "FGCPP"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-03-31",
+   "value": 43455000,
+   "basis": "fair value",
+   "prevValue": 119384000,
+   "prevEnd": "2025-12-31",
+   "change": -0.6360065000335053,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1591890/000149315226021749/0001493152-26-021749-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001591890&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 0,
+   "radarLatestUrl": null,
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 119384000
+    },
+    {
+     "end": "2026-03-31",
+     "value": 43455000
+    }
+   ],
+   "rank": 78
+  },
+  {
+   "cik": "0001928581",
+   "name": "GMEX ROBOTICS CORPORATION",
+   "tickers": [
+    "GMEX"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-06-30",
+   "value": 36611405,
+   "basis": "fair value",
+   "prevValue": null,
+   "prevEnd": null,
+   "change": null,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1928581/000149315226049631/0001493152-26-049631-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001928581&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 0,
+   "radarLatestUrl": null,
+   "history": [
+    {
+     "end": "2026-06-30",
+     "value": 36611405
+    }
+   ],
+   "rank": 79
+  },
+  {
+   "cik": "0001690080",
+   "name": "Forum Markets, Incorporated",
+   "tickers": [
+    "FRMM"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 35524000,
+   "basis": "fair value",
+   "prevValue": 21644000,
+   "prevEnd": "2026-06-30",
+   "change": 0.6412862687118832,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1690080/000121390026119911/0001213900-26-119911-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001690080&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 0,
+   "radarLatestUrl": null,
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 61587000
+    },
+    {
+     "end": "2026-03-31",
+     "value": 28307000
+    },
+    {
+     "end": "2026-06-30",
+     "value": 21644000
+    },
+    {
+     "end": "2026-09-30",
+     "value": 35524000
+    }
+   ],
+   "rank": 80
+  },
+  {
+   "cik": "0002060703",
+   "name": "Canary Staked SUI ETF",
+   "tickers": [
+    "SUIS"
+   ],
+   "type": "Fund or ETF",
+   "periodEnd": "2026-09-30",
+   "value": 33936747,
+   "basis": "fair value",
+   "prevValue": 20408361,
+   "prevEnd": "2026-06-30",
+   "change": 0.6628844913121636,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/2060703/000199937126025344/0001999371-26-025344-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002060703&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 0,
+   "radarLatestUrl": null,
+   "history": [
+    {
+     "end": "2026-03-31",
+     "value": 24200340
+    },
+    {
+     "end": "2026-06-30",
+     "value": 20408361
+    },
+    {
+     "end": "2026-09-30",
+     "value": 33936747
+    }
+   ],
+   "rank": 81
+  },
+  {
+   "cik": "0001956741",
+   "name": "Zone Frontier Inc",
+   "tickers": [
+    "ZONE"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-06-30",
+   "value": 33480376,
+   "basis": "current + noncurrent",
+   "prevValue": 42741907,
+   "prevEnd": "2026-03-31",
+   "change": -0.21668502062858355,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1956741/000121390026104157/0001213900-26-104157-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001956741&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 1,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1956741/000121390026121558/ea0312107-10q_zone.htm",
+   "history": [
+    {
+     "end": "2026-03-31",
+     "value": 42741907
+    },
+    {
+     "end": "2026-06-30",
+     "value": 33480376
+    }
+   ],
+   "rank": 82
+  },
+  {
+   "cik": "0001579878",
+   "name": "FIGMA, INC.",
+   "tickers": [
+    "FIG"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 30383000,
+   "basis": "current + noncurrent",
+   "prevValue": 25935000,
+   "prevEnd": "2026-06-30",
+   "change": 0.17150568729516097,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1579878/000162828026070272/0001628280-26-070272-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001579878&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 0,
+   "radarLatestUrl": null,
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 30691000
+    },
+    {
+     "end": "2026-03-31",
+     "value": 27483000
+    },
+    {
+     "end": "2026-06-30",
+     "value": 25935000
+    },
+    {
+     "end": "2026-09-30",
+     "value": 30383000
+    }
+   ],
+   "rank": 83
+  },
+  {
+   "cik": "0001819989",
+   "name": "Cipher Digital Inc.",
+   "tickers": [
+    "CIFR"
+   ],
+   "type": "Miner",
+   "periodEnd": "2026-09-30",
+   "value": 25943000,
+   "basis": "fair value",
+   "prevValue": 37802000,
+   "prevEnd": "2026-06-30",
+   "change": -0.3137135601290937,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1819989/000181998926000050/0001819989-26-000050-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001819989&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 1,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1819989/000181998926000047/cifr-20261102.htm",
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 125400000
+    },
+    {
+     "end": "2026-03-31",
+     "value": 76150000
+    },
+    {
+     "end": "2026-06-30",
+     "value": 37802000
+    },
+    {
+     "end": "2026-09-30",
+     "value": 25943000
+    }
+   ],
+   "rank": 84
+  },
+  {
+   "cik": "0001714562",
+   "name": "GAMESQUARE HOLDINGS, INC.",
+   "tickers": [
+    "GAME"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 25628825,
+   "basis": "fair value",
+   "prevValue": 23454063,
+   "prevEnd": "2026-06-30",
+   "change": 0.09272431817037415,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1714562/000149315226052408/0001493152-26-052408-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001714562&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 3,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1714562/000149315226056657/form8-k.htm",
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 5987720
+    },
+    {
+     "end": "2026-03-31",
+     "value": 22836912
+    },
+    {
+     "end": "2026-06-30",
+     "value": 23454063
+    },
+    {
+     "end": "2026-09-30",
+     "value": 25628825
+    }
+   ],
+   "rank": 85
+  },
+  {
+   "cik": "0002028541",
+   "name": "VanEck Solana ETF",
+   "tickers": [
+    "VSOL"
+   ],
+   "type": "Fund or ETF",
+   "periodEnd": "2026-09-30",
+   "value": 25575790,
+   "basis": "fair value",
+   "prevValue": 14319110,
+   "prevEnd": "2026-06-30",
+   "change": 0.7861298642164213,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/2028541/000093041326003325/0000930413-26-003325-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002028541&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 2,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/2028541/000202854126000014/vsol-20261116.htm",
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 23539566
+    },
+    {
+     "end": "2026-03-31",
+     "value": 14863788
+    },
+    {
+     "end": "2026-06-30",
+     "value": 14319110
+    },
+    {
+     "end": "2026-09-30",
+     "value": 25575790
+    }
+   ],
+   "rank": 86
+  },
+  {
+   "cik": "0001571934",
+   "name": "TAO Synergies Inc.",
+   "tickers": [
+    "TAOX"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 25379795,
+   "basis": "fair value",
+   "prevValue": 16809405,
+   "prevEnd": "2026-06-30",
+   "change": 0.5098568331240755,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1571934/000110465926128507/0001104659-26-128507-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001571934&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 1,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1571934/000110465926128507/taox-20260930x10q.htm",
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 17927186
+    },
+    {
+     "end": "2026-03-31",
+     "value": 25157897
+    },
+    {
+     "end": "2026-06-30",
+     "value": 16809405
+    },
+    {
+     "end": "2026-09-30",
+     "value": 25379795
+    }
+   ],
+   "rank": 87
+  },
+  {
+   "cik": "0001821534",
+   "name": "Exodus Movement, Inc.",
+   "tickers": [
+    "EXOD"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 25264000,
+   "basis": "fair value",
+   "prevValue": 37315000,
+   "prevEnd": "2026-06-30",
+   "change": -0.32295323596408954,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1821534/000162828026072336/0001628280-26-072336-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001821534&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 1,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1821534/000162828026072336/exod-20260930.htm",
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 156447000
+    },
+    {
+     "end": "2026-03-31",
+     "value": 48229000
+    },
+    {
+     "end": "2026-06-30",
+     "value": 37315000
+    },
+    {
+     "end": "2026-09-30",
+     "value": 25264000
+    }
+   ],
+   "rank": 88
+  },
+  {
+   "cik": "0001854368",
+   "name": "Digi Power X Inc.",
+   "tickers": [
+    "DGXX"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 24459686,
+   "basis": "current + noncurrent",
+   "prevValue": 14303261,
+   "prevEnd": "2026-06-30",
+   "change": 0.7100775830071199,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1854368/000121390026119394/0001213900-26-119394-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001854368&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 1,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1854368/000121390026119211/ea0312121-8k_digi.htm",
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 14814180
+    },
+    {
+     "end": "2026-03-31",
+     "value": 13561396
+    },
+    {
+     "end": "2026-06-30",
+     "value": 14303261
+    },
+    {
+     "end": "2026-09-30",
+     "value": 24459686
+    }
+   ],
+   "rank": 89
+  },
+  {
+   "cik": "0001720424",
+   "name": "HIVE DIGITAL TECHNOLOGIES LTD.",
+   "tickers": [
+    "HIVE"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 22622000,
+   "basis": "fair value",
+   "prevValue": 11248000,
+   "prevEnd": "2026-06-30",
+   "change": 1.0112019914651493,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1720424/000106299326005842/0001062993-26-005842-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001720424&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 2,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1720424/000106299326005856/form8k.htm",
+   "history": [
+    {
+     "end": "2025-03-31",
+     "value": 181146000
+    },
+    {
+     "end": "2026-03-31",
+     "value": 10822000
+    },
+    {
+     "end": "2026-06-30",
+     "value": 11248000
+    },
+    {
+     "end": "2026-09-30",
+     "value": 22622000
+    }
+   ],
+   "rank": 90
+  },
+  {
+   "cik": "0002060717",
+   "name": "VanEck Avalanche ETF",
+   "tickers": [
+    "VAVX"
+   ],
+   "type": "Fund or ETF",
+   "periodEnd": "2026-09-30",
+   "value": 22064999,
+   "basis": "fair value",
+   "prevValue": 11568748,
+   "prevEnd": "2026-06-30",
+   "change": 0.9072935982355221,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/2060717/000093041326003326/0000930413-26-003326-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002060717&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 1,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/2060717/000093041326003326/c118071_10q-ixbrl.htm",
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 2517563
+    },
+    {
+     "end": "2026-03-31",
+     "value": 11140836
+    },
+    {
+     "end": "2026-06-30",
+     "value": 11568748
+    },
+    {
+     "end": "2026-09-30",
+     "value": 22064999
+    }
+   ],
+   "rank": 91
+  },
+  {
+   "cik": "0001889123",
+   "name": "Fold Holdings, Inc.",
+   "tickers": [
+    "FLD",
+    "FLDDW"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 20653640,
+   "basis": "fair value",
+   "prevValue": 15860313,
+   "prevEnd": "2026-06-30",
+   "change": 0.3022214630947069,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1889123/000119312526455493/0001193125-26-455493-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001889123&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 7,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1889123/000119312526490248/424b3_no._3_cef.htm",
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 140531660
+    },
+    {
+     "end": "2026-03-31",
+     "value": 61609205
+    },
+    {
+     "end": "2026-06-30",
+     "value": 15860313
+    },
+    {
+     "end": "2026-09-30",
+     "value": 20653640
+    }
+   ],
+   "rank": 92
+  },
+  {
+   "cik": "0002057388",
+   "name": "FRANKLIN SOLANA TRUST",
+   "tickers": [
+    "SOEZ"
+   ],
+   "type": "Fund or ETF",
+   "periodEnd": "2026-09-30",
+   "value": 17430135,
+   "basis": "fair value",
+   "prevValue": 8521865,
+   "prevEnd": "2026-06-30",
+   "change": 1.0453427741462695,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/2057388/000114036126043714/0001140361-26-043714-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002057388&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 1,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/2057388/000114036126043714/ef20080542_10q.htm",
+   "history": [
+    {
+     "end": "2026-03-31",
+     "value": 9365458
+    },
+    {
+     "end": "2026-06-30",
+     "value": 8521865
+    },
+    {
+     "end": "2026-09-30",
+     "value": 17430135
+    }
+   ],
+   "rank": 93
+  },
+  {
+   "cik": "0002033807",
+   "name": "FRANKLIN CRYPTO TRUST",
+   "tickers": [
+    "EZPZ"
+   ],
+   "type": "Fund or ETF",
+   "periodEnd": "2026-09-30",
+   "value": 17027480,
+   "basis": "fair value",
+   "prevValue": 11735475,
+   "prevEnd": "2026-06-30",
+   "change": 0.45094084389426076,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/2033807/000114036126043713/0001140361-26-043713-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002033807&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 2,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/2033807/000207184426001935/draftezpz424b3nov2026.htm",
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 10216868
+    },
+    {
+     "end": "2026-03-31",
+     "value": 10382311
+    },
+    {
+     "end": "2026-06-30",
+     "value": 11735475
+    },
+    {
+     "end": "2026-09-30",
+     "value": 17027480
+    }
+   ],
+   "rank": 94
+  },
+  {
+   "cik": "0001446159",
+   "name": "Axe Compute Inc.",
+   "tickers": [
+    "AGPU"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 15171654,
+   "basis": "fair value",
+   "prevValue": 11144775,
+   "prevEnd": "2026-06-30",
+   "change": 0.3613243874371623,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1446159/000117184326007507/0001171843-26-007507-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001446159&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 0,
+   "radarLatestUrl": null,
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 24439334
+    },
+    {
+     "end": "2026-03-31",
+     "value": 26162267
+    },
+    {
+     "end": "2026-06-30",
+     "value": 11144775
+    },
+    {
+     "end": "2026-09-30",
+     "value": 15171654
+    }
+   ],
+   "rank": 95
+  },
+  {
+   "cik": "0002039461",
+   "name": "Canary Litecoin ETF",
+   "tickers": [
+    "LTCC"
+   ],
+   "type": "Fund or ETF",
+   "periodEnd": "2026-09-30",
+   "value": 14194644,
+   "basis": "fair value",
+   "prevValue": 5305848,
+   "prevEnd": "2026-06-30",
+   "change": 1.6752828200129366,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/2039461/000199937126025339/0001999371-26-025339-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002039461&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 2,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/2039461/000199937126027070/ltcc-424b3_120426.htm",
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 6966111
+    },
+    {
+     "end": "2026-03-31",
+     "value": 6221839
+    },
+    {
+     "end": "2026-06-30",
+     "value": 5305848
+    },
+    {
+     "end": "2026-09-30",
+     "value": 14194644
+    }
+   ],
+   "rank": 96
+  },
+  {
+   "cik": "0001985840",
+   "name": "Hashdex Commodities Trust",
+   "tickers": [],
+   "type": "Fund or ETF",
+   "periodEnd": "2026-06-30",
+   "value": 13234771,
+   "basis": "fair value",
+   "prevValue": 9141203,
+   "prevEnd": "2026-03-31",
+   "change": 0.4478150195329871,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1985840/000121390026088483/0001213900-26-088483-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001985840&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 0,
+   "radarLatestUrl": null,
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 11812267
+    },
+    {
+     "end": "2026-03-31",
+     "value": 9141203
+    },
+    {
+     "end": "2026-06-30",
+     "value": 13234771
+    }
+   ],
+   "rank": 97
+  },
+  {
+   "cik": "0002061626",
+   "name": "21Shares Sui ETF",
+   "tickers": [
+    "TSUI"
+   ],
+   "type": "Fund or ETF",
+   "periodEnd": "2026-06-30",
+   "value": 12638703,
+   "basis": "fair value",
+   "prevValue": 15093069,
+   "prevEnd": "2026-03-31",
+   "change": -0.16261543626415542,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/2061626/000121390026088492/0001213900-26-088492-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002061626&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 0,
+   "radarLatestUrl": null,
+   "history": [
+    {
+     "end": "2026-03-31",
+     "value": 15093069
+    },
+    {
+     "end": "2026-06-30",
+     "value": 12638703
+    }
+   ],
+   "rank": 98
+  },
+  {
+   "cik": "0000088000",
+   "name": "HORIZON KINETICS HOLDING CORPORATION",
+   "tickers": [
+    "HKHC"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 12034000,
+   "basis": "fair value",
+   "prevValue": 8252000,
+   "prevEnd": "2026-06-30",
+   "change": 0.4583131362094038,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/88000/000119312526458442/0001193125-26-458442-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000088000&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 1,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/88000/000119312526458440/hkhc-20261112.htm",
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 12509000
+    },
+    {
+     "end": "2026-03-31",
+     "value": 9687000
+    },
+    {
+     "end": "2026-06-30",
+     "value": 8252000
+    },
+    {
+     "end": "2026-09-30",
+     "value": 12034000
+    }
+   ],
+   "rank": 99
+  },
+  {
+   "cik": "0001830081",
+   "name": "RUM Group Inc.",
+   "tickers": [
+    "RUM",
+    "RUMBW"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 11091139,
+   "basis": "current + noncurrent",
+   "prevValue": 20352467,
+   "prevEnd": "2026-06-30",
+   "change": -0.4550469483625744,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1830081/000121390026118479/0001213900-26-118479-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001830081&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 2,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1830081/000121390026118457/ea0311618-8k_rum.htm",
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 18450362
+    },
+    {
+     "end": "2026-03-31",
+     "value": 14384759
+    },
+    {
+     "end": "2026-06-30",
+     "value": 20352467
+    },
+    {
+     "end": "2026-09-30",
+     "value": 11091139
+    }
+   ],
+   "rank": 100
+  },
+  {
+   "cik": "0001879403",
+   "name": "Stratum Holdings Corp",
+   "tickers": [
+    "SRTM"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 10445827,
+   "basis": "fair value",
+   "prevValue": 10311342,
+   "prevEnd": "2026-06-30",
+   "change": 0.013042434243767689,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1879403/000143774926038491/0001437749-26-038491-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001879403&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 0,
+   "radarLatestUrl": null,
+   "history": [
+    {
+     "end": "2025-03-31",
+     "value": 8142127
+    },
+    {
+     "end": "2025-12-31",
+     "value": 0
+    },
+    {
+     "end": "2026-03-31",
+     "value": 8142127
+    },
+    {
+     "end": "2026-06-30",
+     "value": 10311342
+    },
+    {
+     "end": "2026-09-30",
+     "value": 10445827
+    }
+   ],
+   "rank": 101
+  },
+  {
+   "cik": "0001438472",
+   "name": "Miami International Holdings, Inc.",
+   "tickers": [
+    "MIAX"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 9816000,
+   "basis": "current + noncurrent",
+   "prevValue": 4753000,
+   "prevEnd": "2026-06-30",
+   "change": 1.0652219650746897,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1438472/000162828026068667/0001628280-26-068667-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001438472&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 0,
+   "radarLatestUrl": null,
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 0
+    },
+    {
+     "end": "2026-06-30",
+     "value": 4753000
+    },
+    {
+     "end": "2026-09-30",
+     "value": 9816000
+    }
+   ],
+   "rank": 102
+  },
+  {
+   "cik": "0000744452",
+   "name": "BNB PLUS CORP.",
+   "tickers": [
+    "BNBX"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 6380991,
+   "basis": "current + noncurrent",
+   "prevValue": 1202024,
+   "prevEnd": "2026-06-30",
+   "change": 4.308538764617013,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/744452/000110465926137430/0001104659-26-137430-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000744452&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 2,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/744452/000110465926137430/bnbx-20260930x10k.htm",
+   "history": [
+    {
+     "end": "2026-03-31",
+     "value": 1335076
+    },
+    {
+     "end": "2026-06-30",
+     "value": 1202024
+    },
+    {
+     "end": "2026-09-30",
+     "value": 6380991
+    }
+   ],
+   "rank": 103
+  },
+  {
+   "cik": "0002081043",
+   "name": "AtaiBeckley Inc.",
+   "tickers": [],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-06-30",
+   "value": 5861000,
+   "basis": "fair value",
+   "prevValue": 6765000,
+   "prevEnd": "2026-03-31",
+   "change": -0.1336289726533629,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/2081043/000119312526344720/0001193125-26-344720-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002081043&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 0,
+   "radarLatestUrl": null,
+   "history": [
+    {
+     "end": "2025-03-31",
+     "value": 4788000
+    },
+    {
+     "end": "2025-06-30",
+     "value": 6216000
+    },
+    {
+     "end": "2025-12-31",
+     "value": 8735000
+    },
+    {
+     "end": "2026-03-31",
+     "value": 6765000
+    },
+    {
+     "end": "2026-06-30",
+     "value": 5861000
+    }
+   ],
+   "rank": 104
+  },
+  {
+   "cik": "0000862651",
+   "name": "Investview, Inc.",
+   "tickers": [
+    "INVU",
+    "INVUP"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 5664813,
+   "basis": "fair value",
+   "prevValue": 4016380,
+   "prevEnd": "2026-06-30",
+   "change": 0.410427549186083,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/862651/000149315226051669/0001493152-26-051669-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000862651&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 0,
+   "radarLatestUrl": null,
+   "history": [
+    {
+     "end": "2025-03-31",
+     "value": 1676351
+    },
+    {
+     "end": "2025-06-30",
+     "value": 2860812
+    },
+    {
+     "end": "2025-09-30",
+     "value": 3794502
+    },
+    {
+     "end": "2025-12-31",
+     "value": 5464011
+    },
+    {
+     "end": "2026-03-31",
+     "value": 4990029
+    },
+    {
+     "end": "2026-06-30",
+     "value": 4016380
+    },
+    {
+     "end": "2026-09-30",
+     "value": 5664813
+    }
+   ],
+   "rank": 105
+  },
+  {
+   "cik": "0001844971",
+   "name": "Vulcan Infrastructure and Power Inc.",
+   "tickers": [
+    "VIP"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 5369000,
+   "basis": "fair value",
+   "prevValue": 6027000,
+   "prevEnd": "2026-06-30",
+   "change": -0.1091753774680604,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1844971/000162828026074207/0001628280-26-074207-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001844971&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 0,
+   "radarLatestUrl": null,
+   "history": [
+    {
+     "end": "2025-03-31",
+     "value": 8405000
+    },
+    {
+     "end": "2025-06-30",
+     "value": 7299000
+    },
+    {
+     "end": "2025-09-30",
+     "value": 6118000
+    },
+    {
+     "end": "2025-12-31",
+     "value": 6477000
+    },
+    {
+     "end": "2026-03-31",
+     "value": 6658000
+    },
+    {
+     "end": "2026-06-30",
+     "value": 6027000
+    },
+    {
+     "end": "2026-09-30",
+     "value": 5369000
+    }
+   ],
+   "rank": 106
+  },
+  {
+   "cik": "0001735556",
+   "name": "SANGRIX INC.",
+   "tickers": [
+    "SGRX"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-06-30",
+   "value": 5078444,
+   "basis": "fair value",
+   "prevValue": null,
+   "prevEnd": null,
+   "change": null,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1735556/000110465926108989/0001104659-26-108989-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001735556&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 0,
+   "radarLatestUrl": null,
+   "history": [
+    {
+     "end": "2026-06-30",
+     "value": 5078444
+    }
+   ],
+   "rank": 107
+  },
+  {
+   "cik": "0001840416",
+   "name": "Sono Group N.V.",
+   "tickers": [
+    "SSM"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 4442000,
+   "basis": "current + noncurrent",
+   "prevValue": 4118000,
+   "prevEnd": "2026-06-30",
+   "change": 0.07867897037396794,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1840416/000117184326007281/0001171843-26-007281-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001840416&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 4,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1840416/000117184326008010/f8k_121126.htm",
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 0
+    },
+    {
+     "end": "2026-03-31",
+     "value": 4709000
+    },
+    {
+     "end": "2026-06-30",
+     "value": 4118000
+    },
+    {
+     "end": "2026-09-30",
+     "value": 4442000
+    }
+   ],
+   "rank": 108
+  },
+  {
+   "cik": "0002041869",
+   "name": "Canary Marinade Solana ETF",
+   "tickers": [
+    "SOLC"
+   ],
+   "type": "Fund or ETF",
+   "periodEnd": "2026-09-30",
+   "value": 4029830,
+   "basis": "fair value",
+   "prevValue": 1470635,
+   "prevEnd": "2026-06-30",
+   "change": 1.7401972617270771,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/2041869/000199937126025342/0001999371-26-025342-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002041869&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 3,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/2041869/000199937126027072/solc-424b3_120426.htm",
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 1926808
+    },
+    {
+     "end": "2026-03-31",
+     "value": 1145618
+    },
+    {
+     "end": "2026-06-30",
+     "value": 1470635
+    },
+    {
+     "end": "2026-09-30",
+     "value": 4029830
+    }
+   ],
+   "rank": 109
+  },
+  {
+   "cik": "0001580490",
+   "name": "I-ON DIGITAL CORP.",
+   "tickers": [
+    "IONI"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 3774165,
+   "basis": "fair value",
+   "prevValue": 1888827,
+   "prevEnd": "2026-06-30",
+   "change": 0.9981528218306918,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1580490/000149315226053833/0001493152-26-053833-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001580490&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 3,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1580490/000149315226053833/form10-q.htm",
+   "history": [
+    {
+     "end": "2026-03-31",
+     "value": 3166193
+    },
+    {
+     "end": "2026-06-30",
+     "value": 1888827
+    },
+    {
+     "end": "2026-09-30",
+     "value": 3774165
+    }
+   ],
+   "rank": 110
+  },
+  {
+   "cik": "0000746210",
+   "name": "TaoWeave, Inc.",
+   "tickers": [
+    "TWAV"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 3764000,
+   "basis": "fair value",
+   "prevValue": 4709000,
+   "prevEnd": "2026-06-30",
+   "change": -0.20067954979825867,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/746210/000143774926036872/0001437749-26-036872-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000746210&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 0,
+   "radarLatestUrl": null,
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 5395000
+    },
+    {
+     "end": "2026-03-31",
+     "value": 7209000
+    },
+    {
+     "end": "2026-06-30",
+     "value": 4709000
+    },
+    {
+     "end": "2026-09-30",
+     "value": 3764000
+    }
+   ],
+   "rank": 111
+  },
+  {
+   "cik": "0001820302",
+   "name": "BAKKT, INC.",
+   "tickers": [
+    "BKKT"
+   ],
+   "type": "Exchange or broker",
+   "periodEnd": "2026-09-30",
+   "value": 3500000,
+   "basis": "fair value",
+   "prevValue": 1200000,
+   "prevEnd": "2026-06-30",
+   "change": 1.9166666666666667,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1820302/000162828026072258/0001628280-26-072258-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001820302&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 2,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1820302/000162828026072258/bakkt-20260930.htm",
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 1200000
+    },
+    {
+     "end": "2026-03-31",
+     "value": 1700000
+    },
+    {
+     "end": "2026-06-30",
+     "value": 1200000
+    },
+    {
+     "end": "2026-09-30",
+     "value": 3500000
+    }
+   ],
+   "rank": 112
+  },
+  {
+   "cik": "0001760903",
+   "name": "BONK, INC.",
+   "tickers": [
+    "BNKK"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 3368230,
+   "basis": "fair value",
+   "prevValue": 11544318,
+   "prevEnd": "2026-06-30",
+   "change": -0.7082348216672479,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1760903/000149315226052596/0001493152-26-052596-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001760903&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 1,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1760903/000149315226052596/form10-q.htm",
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 17975241
+    },
+    {
+     "end": "2026-03-31",
+     "value": 16420525
+    },
+    {
+     "end": "2026-06-30",
+     "value": 11544318
+    },
+    {
+     "end": "2026-09-30",
+     "value": 3368230
+    }
+   ],
+   "rank": 113
+  },
+  {
+   "cik": "0001627282",
+   "name": "CALIBERCOS INC.",
+   "tickers": [
+    "CWD"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 3300000,
+   "basis": "fair value",
+   "prevValue": 1700000,
+   "prevEnd": "2026-06-30",
+   "change": 0.9411764705882353,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1627282/000162728226000086/0001627282-26-000086-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001627282&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 3,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1627282/000162728226000090/cwd-20261120.htm",
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 6800000
+    },
+    {
+     "end": "2026-03-31",
+     "value": 4500000
+    },
+    {
+     "end": "2026-06-30",
+     "value": 1700000
+    },
+    {
+     "end": "2026-09-30",
+     "value": 3300000
+    }
+   ],
+   "rank": 114
+  },
+  {
+   "cik": "0001854480",
+   "name": "DEVVSTREAM CORP.",
+   "tickers": [],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-04-30",
+   "value": 2738489,
+   "basis": "fair value",
+   "prevValue": null,
+   "prevEnd": null,
+   "change": null,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1854480/000114036126025221/0001140361-26-025221-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001854480&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 0,
+   "radarLatestUrl": null,
+   "history": [
+    {
+     "end": "2025-07-31",
+     "value": 0
+    },
+    {
+     "end": "2026-04-30",
+     "value": 2738489
+    }
+   ],
+   "rank": 115
+  },
+  {
+   "cik": "0001839341",
+   "name": "Core Scientific, Inc./tx",
+   "tickers": [
+    "CORZ",
+    "CORZW",
+    "CORZR",
+    "CORZZ"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 2690000,
+   "basis": "current + noncurrent",
+   "prevValue": 49675000,
+   "prevEnd": "2026-06-30",
+   "change": -0.9458480120785103,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000030/0001839341-26-000030-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001839341&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 2,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000033/core-20261123.htm",
+   "history": [
+    {
+     "end": "2025-03-31",
+     "value": 80646000
+    },
+    {
+     "end": "2025-12-31",
+     "value": 222000000
+    },
+    {
+     "end": "2026-03-31",
+     "value": 37312000
+    },
+    {
+     "end": "2026-06-30",
+     "value": 49675000
+    },
+    {
+     "end": "2026-09-30",
+     "value": 2690000
+    }
+   ],
+   "rank": 116
+  },
+  {
+   "cik": "0002066824",
+   "name": "VanEck BNB ETF",
+   "tickers": [
+    "VBNB"
+   ],
+   "type": "Fund or ETF",
+   "periodEnd": "2026-09-30",
+   "value": 2686585,
+   "basis": "fair value",
+   "prevValue": 2141463,
+   "prevEnd": "2026-06-30",
+   "change": 0.25455588072266483,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/2066824/000093041326003327/0000930413-26-003327-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002066824&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 1,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/2066824/000093041326003327/c118072_10q-ixbrl.htm",
+   "history": [
+    {
+     "end": "2026-06-30",
+     "value": 2141463
+    },
+    {
+     "end": "2026-09-30",
+     "value": 2686585
+    }
+   ],
+   "rank": 117
+  },
+  {
+   "cik": "0001546296",
+   "name": "Professional Diversity Network, Inc.",
+   "tickers": [
+    "IPDN"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 2593780,
+   "basis": "fair value",
+   "prevValue": null,
+   "prevEnd": null,
+   "change": null,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1546296/000143774926037029/0001437749-26-037029-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001546296&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 0,
+   "radarLatestUrl": null,
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 2593780
+    },
+    {
+     "end": "2026-09-30",
+     "value": 2593780
+    }
+   ],
+   "rank": 118
+  },
+  {
+   "cik": "0002039060",
+   "name": "Robin Energy Ltd.",
+   "tickers": [
+    "RBNE"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-06-30",
+   "value": 2576214,
+   "basis": "fair value",
+   "prevValue": null,
+   "prevEnd": null,
+   "change": null,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/2039060/000114036126037396/0001140361-26-037396-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002039060&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 0,
+   "radarLatestUrl": null,
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 3851400
+    },
+    {
+     "end": "2026-06-30",
+     "value": 2576214
+    }
+   ],
+   "rank": 119
+  },
+  {
+   "cik": "0001471727",
+   "name": "SRX Global Inc.",
+   "tickers": [
+    "SRXH"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-06-30",
+   "value": 2120000,
+   "basis": "fair value",
+   "prevValue": 8333000,
+   "prevEnd": "2026-03-31",
+   "change": -0.7455898235929437,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1471727/000149315226037793/0001493152-26-037793-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001471727&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 0,
+   "radarLatestUrl": null,
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 7996000
+    },
+    {
+     "end": "2026-03-31",
+     "value": 8333000
+    },
+    {
+     "end": "2026-06-30",
+     "value": 2120000
+    }
+   ],
+   "rank": 120
+  },
+  {
+   "cik": "0001218683",
+   "name": "Big Digital Energy, Inc.",
+   "tickers": [
+    "BGDE"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 1738320,
+   "basis": "current + noncurrent",
+   "prevValue": null,
+   "prevEnd": null,
+   "change": null,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1218683/000121390026119616/0001213900-26-119616-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001218683&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 3,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1218683/000121390026122227/ea0312991-424b3_bigdigital.htm",
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 903784
+    },
+    {
+     "end": "2026-09-30",
+     "value": 1738320
+    }
+   ],
+   "rank": 121
+  },
+  {
+   "cik": "0001853825",
+   "name": "Datacentrex, Inc.",
+   "tickers": [
+    "DTCX"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 1736796,
+   "basis": "fair value",
+   "prevValue": 5985071,
+   "prevEnd": "2026-06-30",
+   "change": -0.7098119638012649,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1853825/000149315226050990/0001493152-26-050990-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001853825&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 2,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1853825/000149315226050997/form8-k.htm",
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 4430202
+    },
+    {
+     "end": "2026-03-31",
+     "value": 5365365
+    },
+    {
+     "end": "2026-06-30",
+     "value": 5985071
+    },
+    {
+     "end": "2026-09-30",
+     "value": 1736796
+    }
+   ],
+   "rank": 122
+  },
+  {
+   "cik": "0001471824",
+   "name": "Teucrium Commodity Trust",
+   "tickers": [
+    "CANE",
+    "CORN",
+    "TAGS",
+    "WEAT",
+    "BTCK",
+    "SOYB"
+   ],
+   "type": "Fund or ETF",
+   "periodEnd": "2026-09-30",
+   "value": 1650784,
+   "basis": "fair value",
+   "prevValue": 1071328,
+   "prevEnd": "2026-06-30",
+   "change": 0.5408763702619552,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1471824/000143774926035812/0001437749-26-035812-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001471824&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 0,
+   "radarLatestUrl": null,
+   "history": [
+    {
+     "end": "2026-06-30",
+     "value": 1071328
+    },
+    {
+     "end": "2026-09-30",
+     "value": 1650784
+    }
+   ],
+   "rank": 123
+  },
+  {
+   "cik": "0002096362",
+   "name": "AIAI HOLDINGS CORPORATION",
+   "tickers": [
+    "AIAI"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-06-30",
+   "value": 1596000,
+   "basis": "fair value",
+   "prevValue": null,
+   "prevEnd": null,
+   "change": null,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/2096362/000149315226047623/0001493152-26-047623-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002096362&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 0,
+   "radarLatestUrl": null,
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 0
+    },
+    {
+     "end": "2026-06-30",
+     "value": 1596000
+    }
+   ],
+   "rank": 124
+  },
+  {
+   "cik": "0001083301",
+   "name": "TERAWULF INC.",
+   "tickers": [
+    "WULF"
+   ],
+   "type": "Miner",
+   "periodEnd": "2026-09-30",
+   "value": 1527000,
+   "basis": "fair value",
+   "prevValue": 133000,
+   "prevEnd": "2026-06-30",
+   "change": 10.481203007518797,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026071671/0001628280-26-071671-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001083301&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 5,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026079803/wulf-20261216.htm",
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 270000
+    },
+    {
+     "end": "2026-03-31",
+     "value": 1237000
+    },
+    {
+     "end": "2026-06-30",
+     "value": 133000
+    },
+    {
+     "end": "2026-09-30",
+     "value": 1527000
+    }
+   ],
+   "rank": 125
+  },
+  {
+   "cik": "0001903595",
+   "name": "HOUSE OF DOGE INC.",
+   "tickers": [
+    "HODO"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-03-31",
+   "value": 1500000,
+   "basis": "fair value",
+   "prevValue": null,
+   "prevEnd": null,
+   "change": null,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1903595/000121390026090312/0001213900-26-090312-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001903595&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 0,
+   "radarLatestUrl": null,
+   "history": [
+    {
+     "end": "2026-03-31",
+     "value": 1500000
+    }
+   ],
+   "rank": 126
+  },
+  {
+   "cik": "0001864055",
+   "name": "ABITS GROUP INC",
+   "tickers": [
+    "ABTS"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-06-30",
+   "value": 1445832,
+   "basis": "fair value",
+   "prevValue": null,
+   "prevEnd": null,
+   "change": null,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1864055/000149315226049133/0001493152-26-049133-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001864055&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 0,
+   "radarLatestUrl": null,
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 1460834
+    },
+    {
+     "end": "2026-06-30",
+     "value": 1445832
+    }
+   ],
+   "rank": 127
+  },
+  {
+   "cik": "0002094496",
+   "name": "SECURITIZE CORP.",
+   "tickers": [
+    "SECZ"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 1381804,
+   "basis": "fair value",
+   "prevValue": null,
+   "prevEnd": null,
+   "change": null,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/2094496/000162828026073910/0001628280-26-073910-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002094496&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 2,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/2094496/000162828026072463/secz-20261109.htm",
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 2023098
+    },
+    {
+     "end": "2026-09-30",
+     "value": 1381804
+    }
+   ],
+   "rank": 128
+  },
+  {
+   "cik": "0001756180",
+   "name": "NOCERA, INC.",
+   "tickers": [
+    "NCRA"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-06-30",
+   "value": 1377574,
+   "basis": "fair value",
+   "prevValue": 1605413,
+   "prevEnd": "2026-03-31",
+   "change": -0.14191924445609946,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1756180/000168316826007582/0001683168-26-007582-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001756180&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 0,
+   "radarLatestUrl": null,
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 0
+    },
+    {
+     "end": "2026-03-31",
+     "value": 1605413
+    },
+    {
+     "end": "2026-06-30",
+     "value": 1377574
+    }
+   ],
+   "rank": 129
+  },
+  {
+   "cik": "0001086745",
+   "name": "FABRIC.AI, INC.",
+   "tickers": [
+    "FABC"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-03-31",
+   "value": 1335336,
+   "basis": "fair value",
+   "prevValue": 1948999,
+   "prevEnd": "2025-12-31",
+   "change": -0.31486060280174594,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1086745/000149315226023860/0001493152-26-023860-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001086745&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 1,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1086745/000149315226051757/form10-q.htm",
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 1948999
+    },
+    {
+     "end": "2026-03-31",
+     "value": 1335336
+    }
+   ],
+   "rank": 130
+  },
+  {
+   "cik": "0001811999",
+   "name": "FARMHOUSE, INC. /NV",
+   "tickers": [
+    "FMHS"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 1312780,
+   "basis": "current + noncurrent",
+   "prevValue": 430251,
+   "prevEnd": "2026-06-30",
+   "change": 2.0511956973952414,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1811999/000109690626001886/0001096906-26-001886-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001811999&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 1,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1811999/000109690626001886/fmhs-20260930_10q.htm",
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 0
+    },
+    {
+     "end": "2026-03-31",
+     "value": 14209
+    },
+    {
+     "end": "2026-06-30",
+     "value": 430251
+    },
+    {
+     "end": "2026-09-30",
+     "value": 1312780
+    }
+   ],
+   "rank": 131
+  },
+  {
+   "cik": "0001830072",
+   "name": "iPower Inc.",
+   "tickers": [
+    "IPW"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 1262913,
+   "basis": "fair value",
+   "prevValue": 2356644,
+   "prevEnd": "2026-06-30",
+   "change": -0.46410531246976633,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1830072/000168316826008868/0001683168-26-008868-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001830072&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 3,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1830072/000168316826008868/ipower_i10q-093026.htm",
+   "history": [
+    {
+     "end": "2025-06-30",
+     "value": 0
+    },
+    {
+     "end": "2026-03-31",
+     "value": 1664827
+    },
+    {
+     "end": "2026-06-30",
+     "value": 2356644
+    },
+    {
+     "end": "2026-09-30",
+     "value": 1262913
+    }
+   ],
+   "rank": 132
+  },
+  {
+   "cik": "0001681682",
+   "name": "ENDRA LIFE SCIENCES INC.",
+   "tickers": [
+    "NDRA"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 1261490,
+   "basis": "current + noncurrent",
+   "prevValue": 1904954,
+   "prevEnd": "2026-06-30",
+   "change": -0.33778453442970274,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1681682/000119312526499567/0001193125-26-499567-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001681682&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 1,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1681682/000121390026120776/ea0312285-10q_endra.htm",
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 79039
+    },
+    {
+     "end": "2026-03-31",
+     "value": 2430781
+    },
+    {
+     "end": "2026-06-30",
+     "value": 1904954
+    },
+    {
+     "end": "2026-09-30",
+     "value": 1261490
+    }
+   ],
+   "rank": 133
+  },
+  {
+   "cik": "0001755058",
+   "name": "ATIF HOLDINGS LIMITED",
+   "tickers": [
+    "AUC"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-07-31",
+   "value": 1229088,
+   "basis": "fair value",
+   "prevValue": null,
+   "prevEnd": null,
+   "change": null,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1755058/000121390026124013/0001213900-26-124013-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001755058&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 0,
+   "radarLatestUrl": null,
+   "history": [
+    {
+     "end": "2026-07-31",
+     "value": 1229088
+    }
+   ],
+   "rank": 134
+  },
+  {
+   "cik": "0001825452",
+   "name": "ONFOLIO HOLDINGS INC.",
+   "tickers": [
+    "ONFO",
+    "ONFOW",
+    "ONFOP"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 1172077,
+   "basis": "fair value",
+   "prevValue": 1332958,
+   "prevEnd": "2026-06-30",
+   "change": -0.12069472556524662,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1825452/000121390026120579/0001213900-26-120579-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001825452&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 1,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1825452/000121390026120579/ea0312347-10q_onfolio.htm",
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 2263471
+    },
+    {
+     "end": "2026-03-31",
+     "value": 1613642
+    },
+    {
+     "end": "2026-06-30",
+     "value": 1332958
+    },
+    {
+     "end": "2026-09-30",
+     "value": 1172077
+    }
+   ],
+   "rank": 135
+  },
+  {
+   "cik": "0001474167",
+   "name": "COSMOS HEALTH INC.",
+   "tickers": [
+    "COSM"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 1124109,
+   "basis": "fair value",
+   "prevValue": 1664500,
+   "prevEnd": "2026-06-30",
+   "change": -0.32465665364974466,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1474167/000147793226007237/0001477932-26-007237-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001474167&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 2,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1474167/000147793226007448/cosm_s3a.htm",
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 1411084
+    },
+    {
+     "end": "2026-03-31",
+     "value": 2068645
+    },
+    {
+     "end": "2026-06-30",
+     "value": 1664500
+    },
+    {
+     "end": "2026-09-30",
+     "value": 1124109
+    }
+   ],
+   "rank": 136
+  },
+  {
+   "cik": "0001843165",
+   "name": "LQR House Inc.",
+   "tickers": [
+    "YHC"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 1108329,
+   "basis": "fair value",
+   "prevValue": 1409340,
+   "prevEnd": "2026-06-30",
+   "change": -0.21358295372301928,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1843165/000121390026120616/0001213900-26-120616-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001843165&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 0,
+   "radarLatestUrl": null,
+   "history": [
+    {
+     "end": "2026-06-30",
+     "value": 1409340
+    },
+    {
+     "end": "2026-09-30",
+     "value": 1108329
+    }
+   ],
+   "rank": 137
+  },
+  {
+   "cik": "0001816937",
+   "name": "BOXABL Inc.",
+   "tickers": [],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-03-31",
+   "value": 1100000,
+   "basis": "fair value",
+   "prevValue": 893000,
+   "prevEnd": "2025-12-31",
+   "change": 0.23180291153415453,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1816937/000149315226023568/0001493152-26-023568-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001816937&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 1,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1906364/000149315226052442/form10-q.htm",
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 893000
+    },
+    {
+     "end": "2026-03-31",
+     "value": 1100000
+    }
+   ],
+   "rank": 138
+  },
+  {
+   "cik": "0001527762",
+   "name": "CHAINCE DIGITAL HOLDINGS INC.",
+   "tickers": [
+    "CD"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 1062499,
+   "basis": "fair value",
+   "prevValue": 738653,
+   "prevEnd": "2026-06-30",
+   "change": 0.43842778679569433,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1527762/000149315226051646/0001493152-26-051646-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001527762&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 2,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1527762/000149315226054333/form8-k.htm",
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 1122628
+    },
+    {
+     "end": "2026-03-31",
+     "value": 843968
+    },
+    {
+     "end": "2026-06-30",
+     "value": 738653
+    },
+    {
+     "end": "2026-09-30",
+     "value": 1062499
+    }
+   ],
+   "rank": 139
+  },
+  {
+   "cik": "0001973062",
+   "name": "VIDA GLOBAL INC.",
+   "tickers": [
+    "VIDA"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 977159,
+   "basis": "fair value",
+   "prevValue": 699525,
+   "prevEnd": "2026-06-30",
+   "change": 0.39688931775133124,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1973062/000149315226052362/0001493152-26-052362-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001973062&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 2,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1973062/000149315226052013/form8-k.htm",
+   "history": [
+    {
+     "end": "2025-03-31",
+     "value": 877099
+    },
+    {
+     "end": "2025-06-30",
+     "value": 1031511
+    },
+    {
+     "end": "2025-09-30",
+     "value": 990635
+    },
+    {
+     "end": "2025-12-31",
+     "value": 1023306
+    },
+    {
+     "end": "2026-03-31",
+     "value": 797950
+    },
+    {
+     "end": "2026-06-30",
+     "value": 699525
+    },
+    {
+     "end": "2026-09-30",
+     "value": 977159
+    }
+   ],
+   "rank": 140
+  },
+  {
+   "cik": "0001435064",
+   "name": "CEMTREX, INC.",
+   "tickers": [
+    "CETX",
+    "CETXP"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-06-30",
+   "value": 970519,
+   "basis": "fair value",
+   "prevValue": 1085163,
+   "prevEnd": "2026-03-31",
+   "change": -0.10564680144826169,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1435064/000149315226038337/0001493152-26-038337-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001435064&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 0,
+   "radarLatestUrl": null,
+   "history": [
+    {
+     "end": "2025-09-30",
+     "value": 1158238
+    },
+    {
+     "end": "2026-03-31",
+     "value": 1085163
+    },
+    {
+     "end": "2026-06-30",
+     "value": 970519
+    }
+   ],
+   "rank": 141
+  },
+  {
+   "cik": "0001530766",
+   "name": "STREAMEX CORP.",
+   "tickers": [
+    "STEX"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 922000,
+   "basis": "current + noncurrent",
+   "prevValue": 6001000,
+   "prevEnd": "2026-06-30",
+   "change": -0.8463589401766373,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1530766/000149315226051398/0001493152-26-051398-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001530766&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 1,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1530766/000149315226051398/form10-q.htm",
+   "history": [
+    {
+     "end": "2026-06-30",
+     "value": 6001000
+    },
+    {
+     "end": "2026-09-30",
+     "value": 922000
+    }
+   ],
+   "rank": 142
+  },
+  {
+   "cik": "0001906364",
+   "name": "BOXABL Inc.",
+   "tickers": [
+    "BXBL"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 858000,
+   "basis": "fair value",
+   "prevValue": null,
+   "prevEnd": null,
+   "change": null,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1906364/000149315226052442/0001493152-26-052442-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001906364&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 1,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1906364/000149315226052442/form10-q.htm",
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 893000
+    },
+    {
+     "end": "2026-09-30",
+     "value": 858000
+    }
+   ],
+   "rank": 143
+  },
+  {
+   "cik": "0001731348",
+   "name": "Tilray Brands, Inc.",
+   "tickers": [
+    "TLRY"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-08-31",
+   "value": 720000,
+   "basis": "fair value",
+   "prevValue": 674000,
+   "prevEnd": "2026-05-31",
+   "change": 0.06824925816023739,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1731348/000143774926032382/0001437749-26-032382-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001731348&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 0,
+   "radarLatestUrl": null,
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 0
+    },
+    {
+     "end": "2026-05-31",
+     "value": 674000
+    },
+    {
+     "end": "2026-08-31",
+     "value": 720000
+    }
+   ],
+   "rank": 144
+  },
+  {
+   "cik": "0001419275",
+   "name": "RTB DIGITAL, INC.",
+   "tickers": [
+    "RTB"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 701000,
+   "basis": "fair value",
+   "prevValue": 2071000,
+   "prevEnd": "2026-06-30",
+   "change": -0.6615161757605021,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1419275/000118518526005398/0001185185-26-005398-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001419275&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 1,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1419275/000118518526005398/rtb10q093026.htm",
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 5222000
+    },
+    {
+     "end": "2026-06-30",
+     "value": 2071000
+    },
+    {
+     "end": "2026-09-30",
+     "value": 701000
+    }
+   ],
+   "rank": 145
+  },
+  {
+   "cik": "0001743971",
+   "name": "MOGU Inc.",
+   "tickers": [
+    "MOGU"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-03-31",
+   "value": 680000,
+   "basis": "current + noncurrent",
+   "prevValue": null,
+   "prevEnd": null,
+   "change": null,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1743971/000119312526315001/0001193125-26-315001-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001743971&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 0,
+   "radarLatestUrl": null,
+   "history": [
+    {
+     "end": "2026-03-31",
+     "value": 680000
+    }
+   ],
+   "rank": 146
+  },
+  {
+   "cik": "0001104038",
+   "name": "OpenWorld, Inc.",
+   "tickers": [
+    "OPNW"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 641000,
+   "basis": "fair value",
+   "prevValue": null,
+   "prevEnd": null,
+   "change": null,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1104038/000121465926014046/0001214659-26-014046-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001104038&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 2,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1104038/000121465926014046/ow102226110q.htm",
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 923000
+    },
+    {
+     "end": "2026-09-30",
+     "value": 641000
+    }
+   ],
+   "rank": 147
+  },
+  {
+   "cik": "0001807389",
+   "name": "Pop Culture Group Co., Ltd",
+   "tickers": [
+    "CPOP"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-06-30",
+   "value": 630000,
+   "basis": "fair value",
+   "prevValue": null,
+   "prevEnd": null,
+   "change": null,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1807389/000121390026120193/0001213900-26-120193-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001807389&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 0,
+   "radarLatestUrl": null,
+   "history": [
+    {
+     "end": "2026-06-30",
+     "value": 630000
+    }
+   ],
+   "rank": 148
+  },
+  {
+   "cik": "0001095146",
+   "name": "Athena Bitcoin Global",
+   "tickers": [],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-03-31",
+   "value": 623000,
+   "basis": "cost",
+   "prevValue": 945000,
+   "prevEnd": "2025-12-31",
+   "change": -0.34074074074074073,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1095146/000168316826003924/0001683168-26-003924-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001095146&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 0,
+   "radarLatestUrl": null,
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 945000
+    },
+    {
+     "end": "2026-03-31",
+     "value": 623000
+    }
+   ],
+   "rank": 149
+  },
+  {
+   "cik": "0001360565",
+   "name": "WHERE FOOD COMES FROM, INC.",
+   "tickers": [
+    "WFCF"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 585000,
+   "basis": "fair value",
+   "prevValue": 410000,
+   "prevEnd": "2026-06-30",
+   "change": 0.4268292682926829,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1360565/000149315226051355/0001493152-26-051355-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001360565&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 0,
+   "radarLatestUrl": null,
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 613000
+    },
+    {
+     "end": "2026-03-31",
+     "value": 478000
+    },
+    {
+     "end": "2026-06-30",
+     "value": 410000
+    },
+    {
+     "end": "2026-09-30",
+     "value": 585000
+    }
+   ],
+   "rank": 150
+  },
+  {
+   "cik": "0001952853",
+   "name": "Massimo Group",
+   "tickers": [
+    "MAMO"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 546312,
+   "basis": "current + noncurrent",
+   "prevValue": 385297,
+   "prevEnd": "2026-06-30",
+   "change": 0.41789840045471416,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1952853/000149315226052381/0001493152-26-052381-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001952853&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 0,
+   "radarLatestUrl": null,
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 573333
+    },
+    {
+     "end": "2026-03-31",
+     "value": 438208
+    },
+    {
+     "end": "2026-06-30",
+     "value": 385297
+    },
+    {
+     "end": "2026-09-30",
+     "value": 546312
+    }
+   ],
+   "rank": 151
+  },
+  {
+   "cik": "0001023994",
+   "name": "OLENOX INDUSTRIES INC.",
+   "tickers": [
+    "OLOX"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 539550,
+   "basis": "current + noncurrent",
+   "prevValue": 531839,
+   "prevEnd": "2026-06-30",
+   "change": 0.014498748681461872,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1023994/000121390026122688/0001213900-26-122688-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001023994&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 0,
+   "radarLatestUrl": null,
+   "history": [
+    {
+     "end": "2026-06-30",
+     "value": 531839
+    },
+    {
+     "end": "2026-09-30",
+     "value": 539550
+    }
+   ],
+   "rank": 152
+  },
+  {
+   "cik": "0001938046",
+   "name": "Mangoceuticals, Inc.",
+   "tickers": [
+    "MGRX"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 500000,
+   "basis": "current + noncurrent",
+   "prevValue": null,
+   "prevEnd": null,
+   "change": null,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1938046/000149315226052611/0001493152-26-052611-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001938046&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 0,
+   "radarLatestUrl": null,
+   "history": [
+    {
+     "end": "2026-09-30",
+     "value": 500000
+    }
+   ],
+   "rank": 153
+  },
+  {
+   "cik": "0002026478",
+   "name": "NEWSMAX INC.",
+   "tickers": [
+    "NMAX"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 438473,
+   "basis": "fair value",
+   "prevValue": 308791,
+   "prevEnd": "2026-06-30",
+   "change": 0.41996690318046836,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/2026478/000202647826000072/0002026478-26-000072-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002026478&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 0,
+   "radarLatestUrl": null,
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 379149
+    },
+    {
+     "end": "2026-03-31",
+     "value": 290514
+    },
+    {
+     "end": "2026-06-30",
+     "value": 308791
+    },
+    {
+     "end": "2026-09-30",
+     "value": 438473
+    }
+   ],
+   "rank": 154
+  },
+  {
+   "cik": "0001533743",
+   "name": "Processa Pharmaceuticals, Inc.",
+   "tickers": [
+    "PCSA"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 431000,
+   "basis": "fair value",
+   "prevValue": 472003,
+   "prevEnd": "2026-06-30",
+   "change": -0.08687021057069552,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1533743/000149315226051827/0001493152-26-051827-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001533743&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 1,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1533743/000149315226051827/form10-q.htm",
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 1145000
+    },
+    {
+     "end": "2026-03-31",
+     "value": 1585356
+    },
+    {
+     "end": "2026-06-30",
+     "value": 472003
+    },
+    {
+     "end": "2026-09-30",
+     "value": 431000
+    }
+   ],
+   "rank": 155
+  },
+  {
+   "cik": "0000102109",
+   "name": "DEFI CAPITAL MARKETS, INC.",
+   "tickers": [
+    "DCM"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 417780,
+   "basis": "current + noncurrent",
+   "prevValue": null,
+   "prevEnd": null,
+   "change": null,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/102109/000110465926131101/0001104659-26-131101-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000102109&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 1,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/102109/000110465926131101/dcm-20260930x10q.htm",
+   "history": [
+    {
+     "end": "2026-03-31",
+     "value": 0
+    },
+    {
+     "end": "2026-09-30",
+     "value": 417780
+    }
+   ],
+   "rank": 156
+  },
+  {
+   "cik": "0001654595",
+   "name": "MEDALIST DIVERSIFIED, INC.",
+   "tickers": [
+    "MDRR"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-06-30",
+   "value": 402964,
+   "basis": "fair value",
+   "prevValue": 402964,
+   "prevEnd": "2026-03-31",
+   "change": 0,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1654595/000110465926095898/0001104659-26-095898-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001654595&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 0,
+   "radarLatestUrl": null,
+   "history": [
+    {
+     "end": "2025-03-31",
+     "value": 55004
+    },
+    {
+     "end": "2025-06-30",
+     "value": 55004
+    },
+    {
+     "end": "2025-09-30",
+     "value": 122738
+    },
+    {
+     "end": "2025-12-31",
+     "value": 293902
+    },
+    {
+     "end": "2026-03-31",
+     "value": 402964
+    },
+    {
+     "end": "2026-06-30",
+     "value": 402964
+    }
+   ],
+   "rank": 157
+  },
+  {
+   "cik": "0001941158",
+   "name": "Wetour Robotics Limited",
+   "tickers": [
+    "WETO"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-06-30",
+   "value": 391758,
+   "basis": "current + noncurrent",
+   "prevValue": null,
+   "prevEnd": null,
+   "change": null,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1941158/000121390026116149/0001213900-26-116149-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001941158&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 0,
+   "radarLatestUrl": null,
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 500000
+    },
+    {
+     "end": "2026-06-30",
+     "value": 391758
+    }
+   ],
+   "rank": 158
+  },
+  {
+   "cik": "0001514183",
+   "name": "SILO PHARMA, INC.",
+   "tickers": [
+    "SILO"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 307338,
+   "basis": "current + noncurrent",
+   "prevValue": 205414,
+   "prevEnd": "2026-06-30",
+   "change": 0.49618818581012003,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1514183/000121390026119792/0001213900-26-119792-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001514183&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 3,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1514183/000121390026124606/ea0313789-424b3_silo.htm",
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 221817
+    },
+    {
+     "end": "2026-03-31",
+     "value": 173462
+    },
+    {
+     "end": "2026-06-30",
+     "value": 205414
+    },
+    {
+     "end": "2026-09-30",
+     "value": 307338
+    }
+   ],
+   "rank": 159
+  },
+  {
+   "cik": "0001859807",
+   "name": "PROFUSA, INC.",
+   "tickers": [
+    "PFSA",
+    "NVACW"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 300000,
+   "basis": "fair value",
+   "prevValue": 300000,
+   "prevEnd": "2026-06-30",
+   "change": 0,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1859807/000121390026119647/0001213900-26-119647-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001859807&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 0,
+   "radarLatestUrl": null,
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 1445000
+    },
+    {
+     "end": "2026-03-31",
+     "value": 300000
+    },
+    {
+     "end": "2026-06-30",
+     "value": 300000
+    },
+    {
+     "end": "2026-09-30",
+     "value": 300000
+    }
+   ],
+   "rank": 160
+  },
+  {
+   "cik": "0001711141",
+   "name": "Leef Brands, Inc.",
+   "tickers": [
+    "LEEEF"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 268716,
+   "basis": "current + noncurrent",
+   "prevValue": null,
+   "prevEnd": null,
+   "change": null,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1711141/000149315226052365/0001493152-26-052365-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001711141&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 1,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1711141/000149315226052365/form10-q.htm",
+   "history": [
+    {
+     "end": "2026-09-30",
+     "value": 268716
+    }
+   ],
+   "rank": 161
+  },
+  {
+   "cik": "0001674440",
+   "name": "AiRWA INC.",
+   "tickers": [
+    "YYAI"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-07-31",
+   "value": 229946,
+   "basis": "fair value",
+   "prevValue": 19245771,
+   "prevEnd": "2026-04-30",
+   "change": -0.9880521284390218,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1674440/000149315226043748/0001493152-26-043748-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001674440&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 0,
+   "radarLatestUrl": null,
+   "history": [
+    {
+     "end": "2026-04-30",
+     "value": 19245771
+    },
+    {
+     "end": "2026-07-31",
+     "value": 229946
+    }
+   ],
+   "rank": 162
+  },
+  {
+   "cik": "0001436229",
+   "name": "BTCS Inc.",
+   "tickers": [
+    "BTCS"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 225384,
+   "basis": "current + noncurrent",
+   "prevValue": 4519000,
+   "prevEnd": "2026-06-30",
+   "change": -0.9501252489488825,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1436229/000149315226051182/0001493152-26-051182-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001436229&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 2,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1436229/000149315226053681/form8-k.htm",
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 2388607
+    },
+    {
+     "end": "2026-03-31",
+     "value": 8753000
+    },
+    {
+     "end": "2026-06-30",
+     "value": 4519000
+    },
+    {
+     "end": "2026-09-30",
+     "value": 225384
+    }
+   ],
+   "rank": 163
+  },
+  {
+   "cik": "0001597846",
+   "name": "Greenpro Capital Corp.",
+   "tickers": [
+    "GRNQ"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 217885,
+   "basis": "fair value",
+   "prevValue": 234055,
+   "prevEnd": "2026-06-30",
+   "change": -0.06908632586357907,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1597846/000149315226051123/0001493152-26-051123-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001597846&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 1,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1597846/000149315226051123/form10-q.htm",
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 282161
+    },
+    {
+     "end": "2026-03-31",
+     "value": 248465
+    },
+    {
+     "end": "2026-06-30",
+     "value": 234055
+    },
+    {
+     "end": "2026-09-30",
+     "value": 217885
+    }
+   ],
+   "rank": 164
+  },
+  {
+   "cik": "0001314196",
+   "name": "THE OLB GROUP, INC.",
+   "tickers": [
+    "OLB"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 203649,
+   "basis": "fair value",
+   "prevValue": 100820,
+   "prevEnd": "2026-06-30",
+   "change": 1.0199266018647093,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1314196/000118518526005591/0001185185-26-005591-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001314196&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 1,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1314196/000118518526005591/olbgroup10q093026.htm",
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 7
+    },
+    {
+     "end": "2026-03-31",
+     "value": 47891
+    },
+    {
+     "end": "2026-06-30",
+     "value": 100820
+    },
+    {
+     "end": "2026-09-30",
+     "value": 203649
+    }
+   ],
+   "rank": 165
+  },
+  {
+   "cik": "0001905956",
+   "name": "Treasure Global Inc",
+   "tickers": [
+    "TSGB",
+    "TGL"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 157694,
+   "basis": "fair value",
+   "prevValue": 148631,
+   "prevEnd": "2026-06-30",
+   "change": 0.060976512302278796,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1905956/000121390026120669/0001213900-26-120669-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001905956&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 0,
+   "radarLatestUrl": null,
+   "history": [
+    {
+     "end": "2026-03-31",
+     "value": 301937
+    },
+    {
+     "end": "2026-06-30",
+     "value": 148631
+    },
+    {
+     "end": "2026-09-30",
+     "value": 157694
+    }
+   ],
+   "rank": 166
+  },
+  {
+   "cik": "0000827876",
+   "name": "CleanSpark, Inc.",
+   "tickers": [
+    "CLSK",
+    "CLSKW"
+   ],
+   "type": "Miner",
+   "periodEnd": "2026-09-30",
+   "value": 151241,
+   "basis": "fair value",
+   "prevValue": 100607000,
+   "prevEnd": "2026-06-30",
+   "change": -0.9984967149403123,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/827876/000119312526476040/0001193125-26-476040-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000827876&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 2,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/827876/000119312526475677/clsk-20261124.htm",
+   "history": [
+    {
+     "end": "2025-09-30",
+     "value": 294648
+    },
+    {
+     "end": "2026-03-31",
+     "value": 111940000
+    },
+    {
+     "end": "2026-06-30",
+     "value": 100607000
+    },
+    {
+     "end": "2026-09-30",
+     "value": 151241
+    }
+   ],
+   "rank": 167
+  },
+  {
+   "cik": "0002080215",
+   "name": "StablecoinX Inc.",
+   "tickers": [
+    "USDE",
+    "USDEW"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 114518,
+   "basis": "fair value",
+   "prevValue": 53366,
+   "prevEnd": "2026-06-30",
+   "change": 1.1458981373908481,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/2080215/000121390026120713/0001213900-26-120713-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002080215&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 2,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/2080215/000121390026121814/ea0312763-424b3_stablecoinx.htm",
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 97912
+    },
+    {
+     "end": "2026-03-31",
+     "value": 70121
+    },
+    {
+     "end": "2026-06-30",
+     "value": 53366
+    },
+    {
+     "end": "2026-09-30",
+     "value": 114518
+    }
+   ],
+   "rank": 168
+  },
+  {
+   "cik": "0001767057",
+   "name": "OSPREY BITCOIN TRUST",
+   "tickers": [
+    "OBTC"
+   ],
+   "type": "Fund or ETF",
+   "periodEnd": "2026-09-30",
+   "value": 83722,
+   "basis": "fair value",
+   "prevValue": 58605,
+   "prevEnd": "2026-06-30",
+   "change": 0.4285679427888994,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1767057/000149315226051287/0001493152-26-051287-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001767057&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 1,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1767057/000149315226051287/form10-q.htm",
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 87316
+    },
+    {
+     "end": "2026-06-30",
+     "value": 58605
+    },
+    {
+     "end": "2026-09-30",
+     "value": 83722
+    }
+   ],
+   "rank": 169
+  },
+  {
+   "cik": "0001785680",
+   "name": "BitVentures Limited",
+   "tickers": [
+    "BVC"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-06-30",
+   "value": 71000,
+   "basis": "current + noncurrent",
+   "prevValue": null,
+   "prevEnd": null,
+   "change": null,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1785680/000143774926032751/0001437749-26-032751-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001785680&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 0,
+   "radarLatestUrl": null,
+   "history": [
+    {
+     "end": "2025-06-30",
+     "value": 0
+    },
+    {
+     "end": "2026-06-30",
+     "value": 71000
+    }
+   ],
+   "rank": 170
+  },
+  {
+   "cik": "0001708341",
+   "name": "ALL IN FUTURETECH ALLIANCE, INC.",
+   "tickers": [
+    "AIFA"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-03-31",
+   "value": 68229,
+   "basis": "current + noncurrent",
+   "prevValue": 260652,
+   "prevEnd": "2025-12-31",
+   "change": -0.7382371898163068,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1708341/000121390026068870/0001213900-26-068870-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001708341&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 0,
+   "radarLatestUrl": null,
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 260652
+    },
+    {
+     "end": "2026-03-31",
+     "value": 68229
+    }
+   ],
+   "rank": 171
+  },
+  {
+   "cik": "0001849380",
+   "name": "ONEMEDNET CORPORATION",
+   "tickers": [
+    "ONMD",
+    "ONMDW"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-03-31",
+   "value": 66000,
+   "basis": "fair value",
+   "prevValue": 506000,
+   "prevEnd": "2025-12-31",
+   "change": -0.8695652173913043,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1849380/000149315226038461/0001493152-26-038461-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001849380&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 3,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1849380/000149315226052633/form424b3.htm",
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 506000
+    },
+    {
+     "end": "2026-03-31",
+     "value": 66000
+    }
+   ],
+   "rank": 172
+  },
+  {
+   "cik": "0001407704",
+   "name": "LINGERIE FIGHTING CHAMPIONSHIPS, INC.",
+   "tickers": [
+    "BOTY"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 53246,
+   "basis": "current + noncurrent",
+   "prevValue": 38760,
+   "prevEnd": "2026-06-30",
+   "change": 0.3737358101135191,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1407704/000164033426001870/0001640334-26-001870-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001407704&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 0,
+   "radarLatestUrl": null,
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 65000
+    },
+    {
+     "end": "2026-06-30",
+     "value": 38760
+    },
+    {
+     "end": "2026-09-30",
+     "value": 53246
+    }
+   ],
+   "rank": 173
+  },
+  {
+   "cik": "0001812727",
+   "name": "RELIANCE GLOBAL GROUP, INC.",
+   "tickers": [
+    "XGPU"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-03-31",
+   "value": 52970,
+   "basis": "current + noncurrent",
+   "prevValue": 108913,
+   "prevEnd": "2025-12-31",
+   "change": -0.5136485084425183,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1812727/000149315226021761/0001493152-26-021761-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001812727&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 1,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1812727/000149315226052577/form10-q.htm",
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 108913
+    },
+    {
+     "end": "2026-03-31",
+     "value": 52970
+    }
+   ],
+   "rank": 174
+  },
+  {
+   "cik": "0001415744",
+   "name": "NORTHERN MINERALS & EXPLORATION LTD.",
+   "tickers": [
+    "NMEX"
+   ],
+   "type": "Miner",
+   "periodEnd": "2026-10-31",
+   "value": 38787,
+   "basis": "fair value",
+   "prevValue": 31476,
+   "prevEnd": "2026-07-31",
+   "change": 0.23227220739611132,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1415744/000143774926039833/0001437749-26-039833-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001415744&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 2,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1415744/000143774926039833/nmex20261031_10q.htm",
+   "history": [
+    {
+     "end": "2025-07-31",
+     "value": 0
+    },
+    {
+     "end": "2026-07-31",
+     "value": 31476
+    },
+    {
+     "end": "2026-10-31",
+     "value": 38787
+    }
+   ],
+   "rank": 175
+  },
+  {
+   "cik": "0001812477",
+   "name": "Keel Infrastructure Corp.",
+   "tickers": [
+    "KEEL"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 36000,
+   "basis": "fair value",
+   "prevValue": 132384000,
+   "prevEnd": "2026-06-30",
+   "change": -0.9997280638143582,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1812477/000181247726000040/0001812477-26-000040-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001812477&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 2,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1812477/000181247726000041/keel-20261105.htm",
+   "history": [
+    {
+     "end": "2025-03-31",
+     "value": 123232000
+    },
+    {
+     "end": "2025-06-30",
+     "value": 125951000
+    },
+    {
+     "end": "2025-09-30",
+     "value": 189211000
+    },
+    {
+     "end": "2025-12-31",
+     "value": 180285000
+    },
+    {
+     "end": "2026-03-31",
+     "value": 168481000
+    },
+    {
+     "end": "2026-06-30",
+     "value": 132384000
+    },
+    {
+     "end": "2026-09-30",
+     "value": 36000
+    }
+   ],
+   "rank": 176
+  },
+  {
+   "cik": "0001688126",
+   "name": "THE CRYPTO COMPANY",
+   "tickers": [
+    "CRCW"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 23089,
+   "basis": "fair value",
+   "prevValue": 13768,
+   "prevEnd": "2026-06-30",
+   "change": 0.6770046484601976,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1688126/000149315226052361/0001493152-26-052361-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001688126&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 0,
+   "radarLatestUrl": null,
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 123794
+    },
+    {
+     "end": "2026-03-31",
+     "value": 18519
+    },
+    {
+     "end": "2026-06-30",
+     "value": 13768
+    },
+    {
+     "end": "2026-09-30",
+     "value": 23089
+    }
+   ],
+   "rank": 177
+  },
+  {
+   "cik": "0002019435",
+   "name": "Blue Gold Limited",
+   "tickers": [
+    "BGL",
+    "BGLWW"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-06-30",
+   "value": 9365,
+   "basis": "fair value",
+   "prevValue": null,
+   "prevEnd": null,
+   "change": null,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/2019435/000121390026116915/0001213900-26-116915-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002019435&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 0,
+   "radarLatestUrl": null,
+   "history": [
+    {
+     "end": "2026-06-30",
+     "value": 9365
+    }
+   ],
+   "rank": 178
+  },
+  {
+   "cik": "0001725911",
+   "name": "NETBRANDS CORP.",
+   "tickers": [
+    "NBND"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-03-31",
+   "value": 4986,
+   "basis": "cost",
+   "prevValue": 16039,
+   "prevEnd": "2025-12-31",
+   "change": -0.6891327389488122,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1725911/000149315226022713/0001493152-26-022713-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001725911&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 0,
+   "radarLatestUrl": null,
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 16039
+    },
+    {
+     "end": "2026-03-31",
+     "value": 4986
+    }
+   ],
+   "rank": 179
+  },
+  {
+   "cik": "0001759186",
+   "name": "Z Squared Inc.",
+   "tickers": [
+    "ZSQR"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 3430,
+   "basis": "fair value",
+   "prevValue": 341,
+   "prevEnd": "2026-06-30",
+   "change": 9.058651026392962,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1759186/000143774926038081/0001437749-26-038081-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001759186&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 0,
+   "radarLatestUrl": null,
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 0
+    },
+    {
+     "end": "2026-06-30",
+     "value": 341
+    },
+    {
+     "end": "2026-09-30",
+     "value": 3430
+    }
+   ],
+   "rank": 180
+  },
+  {
+   "cik": "0002002453",
+   "name": "STAK Inc.",
+   "tickers": [
+    "STAK"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-06-30",
+   "value": 2151,
+   "basis": "fair value",
+   "prevValue": null,
+   "prevEnd": null,
+   "change": null,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/2002453/000149315226047890/0001493152-26-047890-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0002002453&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 0,
+   "radarLatestUrl": null,
+   "history": [
+    {
+     "end": "2026-06-30",
+     "value": 2151
+    }
+   ],
+   "rank": 181
+  },
+  {
+   "cik": "0001944399",
+   "name": "Perpetuals.com Ltd",
+   "tickers": [
+    "PDC"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-04-30",
+   "value": 1727,
+   "basis": "fair value",
+   "prevValue": null,
+   "prevEnd": null,
+   "change": null,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1944399/000121390026101514/0001213900-26-101514-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001944399&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 0,
+   "radarLatestUrl": null,
+   "history": [
+    {
+     "end": "2026-04-30",
+     "value": 1727
+    }
+   ],
+   "rank": 182
+  },
+  {
+   "cik": "0001437750",
+   "name": "T-REX Acquisition Corp.",
+   "tickers": [
+    "TRXA"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-03-31",
+   "value": 150,
+   "basis": "current + noncurrent",
+   "prevValue": null,
+   "prevEnd": null,
+   "change": null,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1437750/000147793226003434/0001477932-26-003434-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001437750&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 0,
+   "radarLatestUrl": null,
+   "history": [
+    {
+     "end": "2025-06-30",
+     "value": 17502
+    },
+    {
+     "end": "2026-03-31",
+     "value": 150
+    }
+   ],
+   "rank": 183
+  },
+  {
+   "cik": "0001784440",
+   "name": "BIOSCIENCE HEALTH INNOVATIONS INC.",
+   "tickers": [
+    "BHIC"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 71,
+   "basis": "fair value",
+   "prevValue": 4500,
+   "prevEnd": "2026-06-30",
+   "change": -0.9842222222222222,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1784440/000109690626001746/0001096906-26-001746-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001784440&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 0,
+   "radarLatestUrl": null,
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 0
+    },
+    {
+     "end": "2026-06-30",
+     "value": 4500
+    },
+    {
+     "end": "2026-09-30",
+     "value": 71
+    }
+   ],
+   "rank": 184
+  },
+  {
+   "cik": "0001652958",
+   "name": "EDGEMODE, INC.",
+   "tickers": [
+    "EDGM"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 51,
+   "basis": "fair value",
+   "prevValue": 51,
+   "prevEnd": "2026-06-30",
+   "change": 0,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1652958/000168316826008710/0001683168-26-008710-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001652958&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 0,
+   "radarLatestUrl": null,
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 51
+    },
+    {
+     "end": "2026-03-31",
+     "value": 51
+    },
+    {
+     "end": "2026-06-30",
+     "value": 51
+    },
+    {
+     "end": "2026-09-30",
+     "value": 51
+    }
+   ],
+   "rank": 185
+  },
+  {
+   "cik": "0001460702",
+   "name": "FF EAI Robotics Ecosystem Inc.",
+   "tickers": [
+    "FFR"
+   ],
+   "type": "Operating company or treasury",
+   "periodEnd": "2026-09-30",
+   "value": 2,
+   "basis": "fair value",
+   "prevValue": 5212903,
+   "prevEnd": "2026-06-30",
+   "change": -0.999999616336617,
+   "filingUrl": "https://www.sec.gov/Archives/edgar/data/1460702/000149315226052088/0001493152-26-052088-index.htm",
+   "filingsPage": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001460702&type=10-&dateb=&owner=include&count=40",
+   "radarMentions": 1,
+   "radarLatestUrl": "https://www.sec.gov/Archives/edgar/data/1460702/000149315226052088/form10-q.htm",
+   "history": [
+    {
+     "end": "2025-12-31",
+     "value": 10250497
+    },
+    {
+     "end": "2026-03-31",
+     "value": 6197267
+    },
+    {
+     "end": "2026-06-30",
+     "value": 5212903
+    },
+    {
+     "end": "2026-09-30",
+     "value": 2
+    }
+   ],
+   "rank": 186
+  }
+ ]
+}

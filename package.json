@@ -1,0 +1,15 @@
+{
+  "name": "slv-discovery-stellar",
+  "version": "1.0.0",
+  "private": false,
+  "description": "sLv Discovery Reverse Alerts for Stellar Hacks: Full Orbit. Verified 30-second market briefings, Stellar private credit RWA spotlight, adaptive learning loop, and Stellar Testnet onchain attestations.",
+  "license": "MIT",
+  "scripts": {
+    "anchor:testnet": "tsx scripts/stellar-testnet-anchor.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "tsx": "^4.23.15",
+    "typescript": "^5"
+  }
+}

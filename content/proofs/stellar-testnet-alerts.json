@@ -1,0 +1,105 @@
+{
+  "network": "Stellar Testnet",
+  "networkPassphrase": "Test SDF Network ; September 2015",
+  "horizonUrl": "https://horizon-testnet.stellar.org",
+  "account": "GBGPNNKVEM44JV23R5HZAEQK36NCC5GIFFSHGDYT4L5SF53DFE5T4XNL",
+  "accountHorizonUrl": "https://horizon-testnet.stellar.org/accounts/GBGPNNKVEM44JV23R5HZAEQK36NCC5GIFFSHGDYT4L5SF53DFE5T4XNL",
+  "accountExplorerUrl": "https://stellar.expert/explorer/testnet/account/GBGPNNKVEM44JV23R5HZAEQK36NCC5GIFFSHGDYT4L5SF53DFE5T4XNL",
+  "anchoredAt": "2026-12-20T04:53:12.333Z",
+  "snapshotDate": "2026-12-19",
+  "rwaSnapshotSha256": "3b7b82fb9d825fa831f1c9f14b1d01446b7b69cb81e79175c24698550fb75e92",
+  "alertsFeedSha256": "3b0eae9a21c1c60b29a035f7cbfdaef36c2dc108370fa8cfd1df057d75c91558",
+  "stellarRwaTvlUsd": 6894877,
+  "globalRwaTvlUsd": 2221127645,
+  "stellarIssuers": [
+    {
+      "name": "Defa By InvoiceMate",
+      "slug": "defa-by-invoicemate",
+      "stellarTvlUsd": 4014292
+    },
+    {
+      "name": "Huma",
+      "slug": "huma",
+      "stellarTvlUsd": 2729068
+    },
+    {
+      "name": "Untangled RWA",
+      "slug": "untangled-rwa",
+      "stellarTvlUsd": 151517
+    }
+  ],
+  "transactions": [
+    {
+      "label": "Stellar RWA Snapshot Anchor",
+      "hash": "f4affe38ad9f930dce513186e7930fe6f19e3212f4f9e235ad1e25370b1a97e0",
+      "ledger": 6343745,
+      "createdAt": "2026-12-20T04:53:01Z",
+      "memo": "SLV-ALERTS:2026-12-19:3b7b82",
+      "successful": true,
+      "manageData": [
+        {
+          "key": "slv_rwa_snapshot_sha256",
+          "value": "3b7b82fb9d825fa831f1c9f14b1d01446b7b69cb81e79175c24698550fb75e92"
+        },
+        {
+          "key": "slv_stellar_rwa_tvl_usd",
+          "value": "6894877"
+        },
+        {
+          "key": "slv_global_rwa_tvl_usd",
+          "value": "2221127645"
+        }
+      ],
+      "horizonUrl": "https://horizon-testnet.stellar.org/transactions/f4affe38ad9f930dce513186e7930fe6f19e3212f4f9e235ad1e25370b1a97e0",
+      "explorerUrl": "https://stellar.expert/explorer/testnet/tx/f4affe38ad9f930dce513186e7930fe6f19e3212f4f9e235ad1e25370b1a97e0"
+    },
+    {
+      "label": "Reverse Alerts Feed Anchor",
+      "hash": "93902aa80ea2a559702eeae125b9096c1f5d9fd165eebdb8bea2e3fad9067514",
+      "ledger": 6343746,
+      "createdAt": "2026-12-20T04:53:06Z",
+      "memo": "SLV-FEED:2026-12-19:3b0eae9a",
+      "successful": true,
+      "manageData": [
+        {
+          "key": "slv_alerts_feed_sha256",
+          "value": "3b0eae9a21c1c60b29a035f7cbfdaef36c2dc108370fa8cfd1df057d75c91558"
+        },
+        {
+          "key": "slv_alerts_count",
+          "value": "8"
+        },
+        {
+          "key": "slv_alerts_url",
+          "value": "https://slvdiscovery.com/alerts"
+        }
+      ],
+      "horizonUrl": "https://horizon-testnet.stellar.org/transactions/93902aa80ea2a559702eeae125b9096c1f5d9fd165eebdb8bea2e3fad9067514",
+      "explorerUrl": "https://stellar.expert/explorer/testnet/tx/93902aa80ea2a559702eeae125b9096c1f5d9fd165eebdb8bea2e3fad9067514"
+    },
+    {
+      "label": "Stellar RWA Issuer Attestation",
+      "hash": "240e9cc2e068d65d650cc3149224c7d5dc9d2892b0c9c5676b12f4259598833c",
+      "ledger": 6343747,
+      "createdAt": "2026-12-20T04:53:11Z",
+      "memo": "SLV-ISSUERS:2026-12-19",
+      "successful": true,
+      "manageData": [
+        {
+          "key": "slv_stellar_issuer_1",
+          "value": "Defa By InvoiceMate:4014292"
+        },
+        {
+          "key": "slv_stellar_issuer_2",
+          "value": "Huma:2729068"
+        },
+        {
+          "key": "slv_stellar_issuer_3",
+          "value": "Untangled RWA:151517"
+        }
+      ],
+      "horizonUrl": "https://horizon-testnet.stellar.org/transactions/240e9cc2e068d65d650cc3149224c7d5dc9d2892b0c9c5676b12f4259598833c",
+      "explorerUrl": "https://stellar.expert/explorer/testnet/tx/240e9cc2e068d65d650cc3149224c7d5dc9d2892b0c9c5676b12f4259598833c"
+    }
+  ]
+}
